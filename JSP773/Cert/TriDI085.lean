@@ -1,0 +1,64 @@
+import JSP773.TriD0
+
+/-!
+# §5 identity 85 of `src/data/small-identities.json`: `(k, ℓ) = (11, 3)`
+
+`w = 6`, `o = 2`, `(x, y, s, t) = (2, 2, 2, 2)`, slope range `ρ = 7/2`, main class
+`(I, J) = (36, -10)`; 41 certificate rows in 7 `B_k` blocks.  Emitted by
+`jsp773/tools_c/gen_trid.py`; every literal below is recomputed from the manuscript's JSON by a
+transcription of the Lean definitions and cross-checked against the independent arithmetic of
+`src/data/verify_small.py:infinity` before emission.  Layout and conventions: exactly those of
+`JSP773/Cert/TriDSmall.lean` (`cert.s`/`cert.A` are the centre/outer exponents of the `f` side,
+`cert.t0`/`cert.B` those of the `g` side).  The consumer face is in `JSP773/TriG113.lean`.
+-/
+
+set_option maxRecDepth 1000000
+
+namespace JSP773.Cert.TriDI085
+
+open JSP773.TriC0 JSP773.TriC3 JSP773.TriC6 JSP773.TriD
+
+/-- The certificate. -/
+def cert : Cert :=
+  { w := 6, o := 2, s := 2, t0 := 2, A := 2, B := 2,
+    shF := [1, 7], shG := [49, 343],
+    jets := [⟨1, 5, [⟨[1], [1, 1, 1, 1, 1], 1, 0⟩]⟩, ⟨2, 4, [⟨[1, 1], [1, 1, 1, 1], 1, 0⟩]⟩, ⟨3, 3, [⟨[1, 1, 1], [1, 1, 1], 1, 0⟩]⟩, ⟨4, 2, [⟨[1, 1, 1, 1], [1, 1], 1, 0⟩]⟩, ⟨5, 1, [⟨[1, 1, 1, 1, 1], [1], 1, 0⟩]⟩, ⟨6, 0, [⟨[1, 1, 1, 1, 1, 1], [], 1, 0⟩]⟩, ⟨4, 1, [⟨[1, 1, 1, 1], [2], 1, 0⟩, ⟨[2, 1, 1, 1], [1], 0, 1⟩]⟩],
+    rows := [[⟨0, 0, 0, 97808319554976868699768807901152067715072000000000⟩], [⟨2, 0, 0, 13721805838473420840625583814840606342512640000000⟩, ⟨0, 0, 1079001672878974758968121684445616896607256576000000, 0⟩], [⟨6, 0, 0, 4456678290057148790164531760140304219996160000⟩, ⟨4, 0, 549830493445470395557225251840065684412825600000, 0⟩, ⟨2, 0, 0, 6878967540495828969877497863567983370832445440000⟩, ⟨0, 0, 0, 417690118754422479324130882131428173701709824000000⟩], [⟨2, 2, 0, 3879073145684940825001889510646227248805314560000⟩, ⟨8, 0, 8036938510001494390865576229130701792000000, 0⟩, ⟨0, 2, 375426779316486222053378568991888916307718963200000, 0⟩, ⟨6, 0, 0, 223449492011448536231755347457834858444800000⟩, ⟨4, 0, 0, 2271064559852995869003531182142106496716800000⟩, ⟨2, 0, 3753141597885637616659013430923852190833049600000, 0⟩, ⟨0, 0, 0, 486036836085196372354143606637729569329224089600000⟩], [⟨12, 0, 22896959404637037477105105021690046790400, 0⟩, ⟨4, 2, 2023785925651108449995233746290863295692800000, 0⟩, ⟨10, 0, 0, 4981240553014762733058713267515094000736000⟩, ⟨2, 2, 0, 47719597144353681576999614282326507585536000000⟩, ⟨8, 0, 367576776967873034515755772071014421913574400, 0⟩, ⟨0, 2, 72308466609167531486665164762900803616768000000, 0⟩, ⟨6, 0, 0, 10465893341003814085177594308399109003006464000⟩, ⟨4, 0, 85442335355172157908939186750064535951178547200, 0⟩, ⟨2, 0, 187551971108952346249022100155576903005667328000, 0⟩, ⟨0, 0, 0, 721971561112861050913225072628481221040537600000⟩], [⟨2, 4, 179121047569687309479066075146387959185408000, 0⟩, ⟨8, 2, 0, 9343393266878918812066942691921951424000⟩, ⟨0, 4, 1986669981575487500518116073283298302361600000, 0⟩, ⟨14, 0, 0, 28982062752552866474598038330013594381⟩, ⟨6, 2, 0, 2034957967149237742763864010520967137536000⟩, ⟨12, 0, 5047274376319223596815712241108282547720, 0⟩, ⟨4, 2, 0, 3429069722698304266938202408968600194457600⟩, ⟨10, 0, 0, 321958550186031999620911037232242393370208⟩, ⟨2, 2, 0, 1917566816837309025916942367565556203122688000⟩, ⟨8, 0, 9471765393967044727328582362604493318330880, 0⟩, ⟨0, 2, 0, 21518281837533605284422374849047280753049600000⟩, ⟨6, 0, 0, 124975306154781769445876417666936575255700736⟩, ⟨4, 0, 776433137063319145556305336805442111904921600, 0⟩, ⟨2, 0, 1752800154007999603658414371005027963109376000, 0⟩, ⟨0, 0, 36549026095665287970663788225143584404275200000, 0⟩], [⟨2, 0, 28943434510086401569901582073351269509308088320000, 0⟩, ⟨0, 0, 0, 2145430957721092664853946255069809416312822169600000⟩]] }
+
+def sideF : SideG := gridSideF cert 11
+def sideG' : SideG := gridSideG cert 3
+
+theorem sideOK_F : sideOK sideF = true := by decide +kernel
+theorem sideOK_G : sideOK sideG' = true := by decide +kernel
+theorem certWF : certWFG cert = true := by decide +kernel
+theorem desc : certDescOK cert = true := by decide +kernel
+theorem ptSlack : ptSlackOKG cert sideF sideG' 36 (-10) 7 2 = true := by
+  decide +kernel
+theorem pos : posOKG 7 2 7 2 36 (-10) = true := by decide +kernel
+
+/-- **The class polynomial**: `verify_small.py:infinity`'s `sums[I, J]`. -/
+theorem classPolyG_eq : classPolyG cert sideF sideG' 36 (-10) =
+    [339513504938881472493648168797475527883547870036828969574129870394745166928287912259747840000000000000000, 0, 0, 0, 0, 0, 0] := by
+  decide +kernel
+
+/-- The classes other than `(I, J)` that tie for the leading degree at the
+closed endpoint `ρ = 7/2`; each of their class polynomials vanishes there. -/
+def others : List (Int × Int) := []
+
+theorem ends : endsOKG cert sideF sideG' 36 (-10) 7 2 others = true := by
+  decide +kernel
+
+theorem main_ne : ph (classPolyG cert sideF sideG' 36 (-10)) 2 7 ≠ 0 := by
+  rw [classPolyG_eq]; decide +kernel
+
+#print axioms sideOK_F
+#print axioms sideOK_G
+#print axioms certWF
+#print axioms desc
+#print axioms ptSlack
+#print axioms pos
+#print axioms classPolyG_eq
+#print axioms ends
+#print axioms main_ne
+
+end JSP773.Cert.TriDI085

@@ -1,0 +1,3 @@
+expected 6065 observed 6065 Counter({'[propext, Classical.choice, Quot.sound]': 6065})
+Certificate declarations 5412 expected 5412
+Counter({'propext': 3068, 'propext, Classical.choice, Quot.sound': 1624, 'none': 720})

@@ -1,0 +1,9 @@
+Admissible slopes 566535 strict cubic successes 560037 remaining 6498 equalities 77
+Partition after the strict test 991 tails 32 local ranks 5475 explicit witnesses
+OpenAI modules checked against pinned Git blob hashes 747
+Finite partition Counter({'off_diagonal': 5153, 'band': 2926, 'pending_short': 2325, 'delta': 1255, 'tails': 925, 'pending_rank': 645, 'local_rank': 30})
+Exceptions for kernel replay Counter({'cubic': 3048, 'rank': 2396, 'quartic': 31}) strict boundary records before tail cut 77
+Identity methods Counter({'sign': 137, 'rational': 7})
+Lean modules 4755
+Verified interval.sha256 1623
+Verified tracked.sha256 768
