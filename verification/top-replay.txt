@@ -1,0 +1,4 @@
+replaying JSP773.EqualLengths
+replaying JSP773.TriC7Owed
+replaying JSP773.Triples
+replaying JSP773.Solution

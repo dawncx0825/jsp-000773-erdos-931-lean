@@ -21,6 +21,7 @@ record mixed python3 scripts/rank/emit.py --mixed
 record cells python3 scripts/rank/cells.py
 record interval python3 scripts/interval/emit.py 0 1623 "${GENERATORS:-2}"
 record links python3 scripts/interval/join.py
+record groups python3 scripts/diagonal/group.py
 record audit python3 scripts/audit.py
 record build lake build
 python3 scripts/check.py > "$log/Audit.lean"

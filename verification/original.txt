@@ -1,0 +1,9 @@
+Erdos931.erdos_931 (k₁ k₂ : ℕ) :
+  k₂ ≥ 3 →
+    k₂ ≤ k₁ →
+      {(n₁, n₂) |
+          n₁ + k₁ ≤ n₂ ∧
+            (∏ i ∈ Finset.Icc 1 k₁, (n₁ + i)).primeFactors = (∏ j ∈ Finset.Icc 1 k₂, (n₂ + j)).primeFactors}.Finite
+'Erdos931.erdos_931' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP773.erdos931_of_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP773.erdos_931' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -5067,6 +5067,6 @@ theorem unequal_of_inputs (wire : WireInputs) (shift : ShiftInputs) (tail : Tail
 theorem erdos931_of_inputs (eq : ∀ k : ℕ, 3 ≤ k → Both k k)
     (wire : WireInputs) (shift : ShiftInputs) (tail : TailInputs) (R : RankInputs) :
     Erdos931Statement :=
-  erdos931_of_halves eq (unequal_of_inputs wire shift tail R)
+  erdos931_from_cases eq (unequal_of_inputs wire shift tail R)
 
 end JSP773.DFiniteSlope

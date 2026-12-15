@@ -1,3 +1,3 @@
-expected 6065 observed 6065 Counter({'[propext, Classical.choice, Quot.sound]': 6065})
-Certificate declarations 5412 expected 5412
-Counter({'propext': 3068, 'propext, Classical.choice, Quot.sound': 1624, 'none': 720})
+expected 6082 observed 6082 Counter({'[propext, Classical.choice, Quot.sound]': 6082})
+Certificate declarations 5982 expected 5982
+Counter({'propext': 3631, 'propext, Classical.choice, Quot.sound': 1631, 'none': 720})

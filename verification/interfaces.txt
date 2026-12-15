@@ -18064,3 +18064,66 @@ JSP773.DFiniteSlope.erdos931_unequal (k ℓ : ℕ) (hl : 3 ≤ ℓ) (hk : ℓ < 
 'JSP773.DFiniteSlope.erdos931_unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
 JSP773.DFiniteSlope.erdos931_of_equal (eq : ∀ (k : ℕ), 3 ≤ k → JSP773.DFiniteSlope.Both k k) : JSP773.Erdos931Statement
 'JSP773.DFiniteSlope.erdos931_of_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.TriC1.blockFilter_sound (c : JSP773.TriC0.Cert) (two : Bool) (Ltab : List (List JSP773.TriC0.Ent)) (capT : ℕ)
+  (centF centG : Bool) (X Y p q g0 g1 : ℕ) (D₁ D₂ : List ℕ) (hWF : JSP773.TriC1.certWF c = true)
+  (hL : Ltab = JSP773.TriC0.expandAll two c.shF c.shG capT c.jets) (hcapT : capT < c.w)
+  (hcapge : c.w - X - Y - 1 ≤ capT) (hX : 1 ≤ X) (hY : 1 ≤ Y) (hp : 1 ≤ p) (hq : 1 ≤ q) (hone : two = false → D₁ = [])
+  (small : List (List JSP773.TriC0.Ent)) (ht : List.map (JSP773.TriC0.filterGrp g0 g1) Ltab = small)
+  (hblk : JSP773.TriC0.blockOKT c small centF centG X Y = true) (hg0 : g0 ≤ JSP773.TriC1.codeOf c D₁ D₂)
+  (hg1 : JSP773.TriC1.codeOf c D₁ D₂ < g1) (htr : p * X + q * Y + D₁.sum + D₂.sum < c.w) :
+  JSP773.TriC0.specCoef c centF centG X Y p q D₁ D₂ = 0
+'JSP773.TriC1.blockFilter_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.TriC4.finish_range {b : JSP773.TriC4.MarkBlock} (hw : JSP773.TriC1.certWF JSP773.TriC0.certLow = true)
+  (h : JSP773.TriC4.ClearRange b 0 100000000000000) : JSP773.TriC4.Cleared JSP773.TriC0.certLow b
+'JSP773.TriC4.finish_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.TriC4.clearRange_of_check {t small : List (List JSP773.TriC0.Ent)} {lo hi : ℕ}
+  (hw : JSP773.TriC1.certWF JSP773.TriC0.certLow = true)
+  (ht : t = JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11 JSP773.TriC0.certLow.jets)
+  (u v : Bool) (X Y : ℕ) (hc : JSP773.TriC0.certLow.w - X - Y - 1 ≤ 11)
+  (hg : List.map (JSP773.TriC0.filterGrp lo hi) t = small)
+  (ok : JSP773.TriC0.blockOKT JSP773.TriC0.certLow small u v X Y = true) : JSP773.TriC4.ClearRange (u, v, X, Y) lo hi
+'JSP773.TriC4.clearRange_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.TriC4.marks_low (centF centG : Bool) (X Y p q : ℕ) (D₁ D₂ : List ℕ) (hX : 1 ≤ X) (hY : 1 ≤ Y) (hp : 1 ≤ p)
+  (hq : 1 ≤ q) (htr : p * X + q * Y + D₁.sum + D₂.sum < JSP773.TriC0.certLow.w) :
+  JSP773.TriC0.specCoef JSP773.TriC0.certLow centF centG X Y p q D₁ D₂ = 0
+'JSP773.TriC4.marks_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.TriC4.marks_middle (centF centG : Bool) (X Y p q : ℕ) (D₁ D₂ : List ℕ) (hX : 1 ≤ X) (hY : 1 ≤ Y) (hp : 1 ≤ p)
+  (hq : 1 ≤ q) (htr : p * X + q * Y + D₁.sum + D₂.sum < JSP773.TriC0.certMiddle.w) :
+  JSP773.TriC0.specCoef JSP773.TriC0.certMiddle centF centG X Y p q D₁ D₂ = 0
+'JSP773.TriC4.marks_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.TriC4.marks_high (centF centG : Bool) (X Y p q : ℕ) (D₁ D₂ : List ℕ) (hX : 1 ≤ X) (hY : 1 ≤ Y) (hp : 1 ≤ p)
+  (hq : 1 ≤ q) (htr : p * X + q * Y + D₁.sum + D₂.sum < JSP773.TriC0.certHigh.w) :
+  JSP773.TriC0.specCoef JSP773.TriC0.certHigh centF centG X Y p q D₁ D₂ = 0
+'JSP773.TriC4.marks_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.TriC7.owed_marks (c : JSP773.TriC0.Cert)
+  (hc : c = JSP773.TriC0.certLow ∨ c = JSP773.TriC0.certMiddle ∨ c = JSP773.TriC0.certHigh) :
+  JSP773.TriC2.certOK c = true ∧ JSP773.TriC7.MarksC c
+'JSP773.TriC7.owed_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.TriC7.owed_middle_ends : JSP773.TriC7.MiddleEndsJne OAI.NumberTheory.Vojta.Unbounded.Four.K
+'JSP773.TriC7.owed_middle_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.equalLengths_onePole_isEmpty {k : ℕ} (hk : 4 ≤ k) : IsEmpty (JSP773.OnePoleData k k)
+'JSP773.equalLengths_onePole_isEmpty' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.equalLengths_twoPole_isEmpty {k : ℕ} (hk : 4 ≤ k) : IsEmpty (JSP773.TwoPoleData k k)
+'JSP773.equalLengths_twoPole_isEmpty' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.triples_onePole_isEmpty : IsEmpty (JSP773.OnePoleData 3 3)
+'JSP773.triples_onePole_isEmpty' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.triples_twoPole_isEmpty : IsEmpty (JSP773.TwoPoleData 3 3)
+'JSP773.triples_twoPole_isEmpty' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.equalLengths_isEmpty (k : ℕ) (hk : 3 ≤ k) : IsEmpty (JSP773.OnePoleData k k) ∧ IsEmpty (JSP773.TwoPoleData k k)
+'JSP773.equalLengths_isEmpty' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.coreExclusion : JSP773.CoreExclusion
+'JSP773.coreExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.erdos931_from_cases
+  (hEq : ∀ (k : ℕ), 3 ≤ k → IsEmpty (JSP773.OnePoleData k k) ∧ IsEmpty (JSP773.TwoPoleData k k))
+  (hUn : ∀ (k ℓ : ℕ), 3 ≤ ℓ → ℓ < k → IsEmpty (JSP773.OnePoleData k ℓ) ∧ IsEmpty (JSP773.TwoPoleData k ℓ)) :
+  JSP773.Erdos931Statement
+'JSP773.erdos931_from_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.erdos931_of_halves : JSP773.Erdos931Statement
+'JSP773.erdos931_of_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP773.erdos_931 (k₁ k₂ : ℕ) :
+  k₂ ≥ 3 →
+    k₂ ≤ k₁ →
+      {(n₁, n₂) |
+          n₁ + k₁ ≤ n₂ ∧
+            (∏ i ∈ Finset.Icc 1 k₁, (n₁ + i)).primeFactors = (∏ j ∈ Finset.Icc 1 k₂, (n₂ + j)).primeFactors}.Finite
+'JSP773.erdos_931' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,24 +1,33 @@
 # Erdős 931 · JSP-000773
 
-Private working tree for the Lean formalization. The full statement in
-[JSP773/Statement.lean](JSP773/Statement.lean) is still conditional on the
-equal-length case. The separate development for that case is excluded here.
+For fixed lengths k ≥ ℓ ≥ 3, there are only finitely many pairs of
+disjoint blocks of consecutive positive integers, of lengths k and ℓ in
+that order, whose products have the same prime divisors.
 
-The proof uses the approach of Peilin Liu and the finite data from
-[the cited revision of the number theory notes](https://github.com/peilinliu66-dev/number-theory-notes/tree/1cc7ace8ca2f4c33eba378d5360543f47472cc1d/Erdos-931).
-The reduction through curves uses the OpenAI Lean library. The companion manuscript
-gives the arguments and tracks differences in hypotheses and grids.
+The complete theorem is [JSP773.erdos_931](JSP773/Solution.lean).
+It has the same type as the main [Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/1888ddd409b7063999cf825847611f92f786f481/FormalConjectures/ErdosProblems/931.lean#L39-L42).
+The products start at n₁ + 1 and n₂ + 1. The condition n₁ + k ≤ n₂
+allows adjacent blocks. Neither of the two length cases is a hypothesis.
+
+**Xiru An** ([@dawncx0825](https://github.com/dawncx0825)) directed the
+formalization with substantial assistance from Claude and OpenAI Codex.
+The proof uses Peilin Liu's strategy and finite data, with a different
+reduction via the OpenAI Lean library and additional arguments for the
+finite cases. See [sources and attribution](NOTICE.md) and the
+[companion paper](https://github.com/dawncx0825/jsp-000773-erdos-931-paper).
 
 ## Entry points
 
-The final module is [DLinksClosed](JSP773/DLinksClosed.lean). All names in the
-table are in the namespace `JSP773.DFiniteSlope`.
+All names in the table are in the namespace `JSP773`.
 
-| Name | Target |
+| Theorem | Conclusion |
 |---|---|
-| `unequal_closed` | Both pole configurations are empty for every `3 ≤ ℓ < k`. |
-| `erdos931_unequal` | Finiteness of `JSP773.Sol k ℓ` for those lengths. |
-| `erdos931_of_equal` | The full conjecture given `∀ k : ℕ, 3 ≤ k → Both k k`. |
+| [`erdos_931`](JSP773/Solution.lean) | The statement with all quantifiers displayed. |
+| [`erdos931_of_halves`](JSP773/Solution.lean) | [`Erdos931Statement`](JSP773/Statement.lean) with both cases discharged. |
+| [`coreExclusion`](JSP773/Solution.lean) | Both pole configurations are impossible at all required lengths. |
+| [`equalLengths_isEmpty`](JSP773/Solution.lean) | The diagonal for k ≥ 3. |
+| [`DFiniteSlope.unequal_closed`](JSP773/DLinksClosed.lean) | The two pole configurations for 3 ≤ ℓ < k. |
+| [`erdos931_from_cases`](JSP773/Final.lean) | The reduction taking a proof of each case. |
 
 [PairReduction](JSP773/PairReduction.lean) applies the curve reduction at a
 fixed pair. [Core](JSP773/Core.lean) and [Final](JSP773/Final.lean) also
@@ -64,7 +73,25 @@ The expected axiom list at the theorem interfaces is
 axiom-free. The unlimited heartbeat setting occurs only in generated
 Appendix D §4.1 files. No compiler-based decision procedure is used.
 
-## Coverage data
+## Equal lengths
+
+[Triples](JSP773/Triples.lean) treats k = 3. The three slope regions
+are (1, 5/4), [5/4, 4/3] and (4/3, 3/2). Both boundary slopes are
+handled in [TriC8Ends](JSP773/TriC8Ends.lean). The marked-point
+checks meet in [TriC7Owed](JSP773/TriC7Owed.lean). The low table
+contains seven blocks that are evaluated in six pieces each.
+[TriFilter](JSP773/TriFilter.lean) proves filtering before aggregation
+preserves the coefficient under test. [TriLowSplit](JSP773/TriLowSplit.lean)
+proves the intervals cover all relevant codes. The literal tables are
+checked against the original in Lean and reproduced by
+`scripts/diagonal/group.py`.
+
+[EqualLengths](JSP773/EqualLengths.lean) treats k ≥ 4. The tables for
+4, 5 and 6 are checked by [EqBLow](JSP773/EqBLow.lean), including
+64 partial checks assembled in [EqBData4](JSP773/Cert/EqBData4.lean).
+For k ≥ 7 the construction uses [EqBCols](JSP773/EqBCols.lean).
+
+## Unequal lengths
 
 The two disjoint sets of unequal lengths in the finite dispatch are tracked separately.
 
@@ -117,5 +144,6 @@ calculations, run `python3 scripts/marks/expand.py`. The tables are
 included in Git and the Lean kernel checks their equality to the expansions.
 
 See the [verification record](verification/README.md) for the commands,
-return codes and transcripts. The [companion manuscript](https://github.com/dawncx0825/jsp-000773-erdos-931-manuscript)
-is kept separately.
+return codes and transcripts. Some comments in intermediate modules
+describe the state when those modules were written. The final assembly
+and verification record give the scope of the submitted proof.

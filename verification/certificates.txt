@@ -12937,3 +12937,2751 @@ JSP773.Cert.TriDI143.main_ne :
       1 2 ≠
     0
 'JSP773.Cert.TriDI143.main_ne' depends on axioms: [propext]
+JSP773.EqB.tbl4_cert : JSP773.EqB.certOK 4 10 JSP773.EqB.tbl4 = true
+'JSP773.EqB.tbl4_cert' depends on axioms: [propext]
+JSP773.EqB.tbl5_cert : JSP773.EqB.certOK 5 6 JSP773.EqB.tbl5 = true
+'JSP773.EqB.tbl5_cert' depends on axioms: [propext]
+JSP773.EqB.tbl6_cert : JSP773.EqB.certOK 6 5 JSP773.EqB.tbl6 = true
+'JSP773.EqB.tbl6_cert' depends on axioms: [propext]
+JSP773.EqB.blk_0_0_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 0 1 1 =
+    true
+'JSP773.EqB.blk_0_0_a' depends on axioms: [propext]
+JSP773.EqB.blk_0_0_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 0 1) =
+    true
+'JSP773.EqB.blk_0_0_b' depends on axioms: [propext]
+JSP773.EqB.blk_0_0_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 0 2 =
+    true
+'JSP773.EqB.blk_0_0_c' depends on axioms: [propext]
+JSP773.EqB.blk_0_0_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 0) =
+    true
+'JSP773.EqB.blk_0_0_d' depends on axioms: [propext]
+JSP773.EqB.blk_0_1_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 1 1 1 =
+    true
+'JSP773.EqB.blk_0_1_a' depends on axioms: [propext]
+JSP773.EqB.blk_0_1_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 1 1) =
+    true
+'JSP773.EqB.blk_0_1_b' depends on axioms: [propext]
+JSP773.EqB.blk_0_1_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 1 2 =
+    true
+'JSP773.EqB.blk_0_1_c' depends on axioms: [propext]
+JSP773.EqB.blk_0_1_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 1) =
+    true
+'JSP773.EqB.blk_0_1_d' depends on axioms: [propext]
+JSP773.EqB.blk_0_2_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 2 1 1 =
+    true
+'JSP773.EqB.blk_0_2_a' depends on axioms: [propext]
+JSP773.EqB.blk_0_2_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 2 1) =
+    true
+'JSP773.EqB.blk_0_2_b' depends on axioms: [propext]
+JSP773.EqB.blk_0_2_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 2 2 =
+    true
+'JSP773.EqB.blk_0_2_c' depends on axioms: [propext]
+JSP773.EqB.blk_0_2_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 2) =
+    true
+'JSP773.EqB.blk_0_2_d' depends on axioms: [propext]
+JSP773.EqB.blk_0_3_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 3 1 1 =
+    true
+'JSP773.EqB.blk_0_3_a' depends on axioms: [propext]
+JSP773.EqB.blk_0_3_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 3 1) =
+    true
+'JSP773.EqB.blk_0_3_b' depends on axioms: [propext]
+JSP773.EqB.blk_0_3_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 3 2 =
+    true
+'JSP773.EqB.blk_0_3_c' depends on axioms: [propext]
+JSP773.EqB.blk_0_3_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 0 3) =
+    true
+'JSP773.EqB.blk_0_3_d' depends on axioms: [propext]
+JSP773.EqB.blk_1_0_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 0 1 1 =
+    true
+'JSP773.EqB.blk_1_0_a' depends on axioms: [propext]
+JSP773.EqB.blk_1_0_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 0 1) =
+    true
+'JSP773.EqB.blk_1_0_b' depends on axioms: [propext]
+JSP773.EqB.blk_1_0_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 0 2 =
+    true
+'JSP773.EqB.blk_1_0_c' depends on axioms: [propext]
+JSP773.EqB.blk_1_0_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 0) =
+    true
+'JSP773.EqB.blk_1_0_d' depends on axioms: [propext]
+JSP773.EqB.blk_1_1_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 1 1 1 =
+    true
+'JSP773.EqB.blk_1_1_a' depends on axioms: [propext]
+JSP773.EqB.blk_1_1_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 1 1) =
+    true
+'JSP773.EqB.blk_1_1_b' depends on axioms: [propext]
+JSP773.EqB.blk_1_1_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 1 2 =
+    true
+'JSP773.EqB.blk_1_1_c' depends on axioms: [propext]
+JSP773.EqB.blk_1_1_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 1) =
+    true
+'JSP773.EqB.blk_1_1_d' depends on axioms: [propext]
+JSP773.EqB.blk_1_2_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 2 1 1 =
+    true
+'JSP773.EqB.blk_1_2_a' depends on axioms: [propext]
+JSP773.EqB.blk_1_2_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 2 1) =
+    true
+'JSP773.EqB.blk_1_2_b' depends on axioms: [propext]
+JSP773.EqB.blk_1_2_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 2 2 =
+    true
+'JSP773.EqB.blk_1_2_c' depends on axioms: [propext]
+JSP773.EqB.blk_1_2_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 2) =
+    true
+'JSP773.EqB.blk_1_2_d' depends on axioms: [propext]
+JSP773.EqB.blk_1_3_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 3 1 1 =
+    true
+'JSP773.EqB.blk_1_3_a' depends on axioms: [propext]
+JSP773.EqB.blk_1_3_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 3 1) =
+    true
+'JSP773.EqB.blk_1_3_b' depends on axioms: [propext]
+JSP773.EqB.blk_1_3_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 3 2 =
+    true
+'JSP773.EqB.blk_1_3_c' depends on axioms: [propext]
+JSP773.EqB.blk_1_3_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 1 3) =
+    true
+'JSP773.EqB.blk_1_3_d' depends on axioms: [propext]
+JSP773.EqB.blk_2_0_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 0 1 1 =
+    true
+'JSP773.EqB.blk_2_0_a' depends on axioms: [propext]
+JSP773.EqB.blk_2_0_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 0 1) =
+    true
+'JSP773.EqB.blk_2_0_b' depends on axioms: [propext]
+JSP773.EqB.blk_2_0_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 0 2 =
+    true
+'JSP773.EqB.blk_2_0_c' depends on axioms: [propext]
+JSP773.EqB.blk_2_0_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 0) =
+    true
+'JSP773.EqB.blk_2_0_d' depends on axioms: [propext]
+JSP773.EqB.blk_2_1_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 1 1 1 =
+    true
+'JSP773.EqB.blk_2_1_a' depends on axioms: [propext]
+JSP773.EqB.blk_2_1_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 1 1) =
+    true
+'JSP773.EqB.blk_2_1_b' depends on axioms: [propext]
+JSP773.EqB.blk_2_1_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 1 2 =
+    true
+'JSP773.EqB.blk_2_1_c' depends on axioms: [propext]
+JSP773.EqB.blk_2_1_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 1) =
+    true
+'JSP773.EqB.blk_2_1_d' depends on axioms: [propext]
+JSP773.EqB.blk_2_2_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 2 1 1 =
+    true
+'JSP773.EqB.blk_2_2_a' depends on axioms: [propext]
+JSP773.EqB.blk_2_2_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 2 1) =
+    true
+'JSP773.EqB.blk_2_2_b' depends on axioms: [propext]
+JSP773.EqB.blk_2_2_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 2 2 =
+    true
+'JSP773.EqB.blk_2_2_c' depends on axioms: [propext]
+JSP773.EqB.blk_2_2_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 2) =
+    true
+'JSP773.EqB.blk_2_2_d' depends on axioms: [propext]
+JSP773.EqB.blk_2_3_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 3 1 1 =
+    true
+'JSP773.EqB.blk_2_3_a' depends on axioms: [propext]
+JSP773.EqB.blk_2_3_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 3 1) =
+    true
+'JSP773.EqB.blk_2_3_b' depends on axioms: [propext]
+JSP773.EqB.blk_2_3_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 3 2 =
+    true
+'JSP773.EqB.blk_2_3_c' depends on axioms: [propext]
+JSP773.EqB.blk_2_3_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 2 3) =
+    true
+'JSP773.EqB.blk_2_3_d' depends on axioms: [propext]
+JSP773.EqB.blk_3_0_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 0 1 1 =
+    true
+'JSP773.EqB.blk_3_0_a' depends on axioms: [propext]
+JSP773.EqB.blk_3_0_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 0 1) =
+    true
+'JSP773.EqB.blk_3_0_b' depends on axioms: [propext]
+JSP773.EqB.blk_3_0_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 0 2 =
+    true
+'JSP773.EqB.blk_3_0_c' depends on axioms: [propext]
+JSP773.EqB.blk_3_0_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 0) =
+    true
+'JSP773.EqB.blk_3_0_d' depends on axioms: [propext]
+JSP773.EqB.blk_3_1_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 1 1 1 =
+    true
+'JSP773.EqB.blk_3_1_a' depends on axioms: [propext]
+JSP773.EqB.blk_3_1_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 1 1) =
+    true
+'JSP773.EqB.blk_3_1_b' depends on axioms: [propext]
+JSP773.EqB.blk_3_1_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 1 2 =
+    true
+'JSP773.EqB.blk_3_1_c' depends on axioms: [propext]
+JSP773.EqB.blk_3_1_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 1) =
+    true
+'JSP773.EqB.blk_3_1_d' depends on axioms: [propext]
+JSP773.EqB.blk_3_2_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 2 1 1 =
+    true
+'JSP773.EqB.blk_3_2_a' depends on axioms: [propext]
+JSP773.EqB.blk_3_2_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 2 1) =
+    true
+'JSP773.EqB.blk_3_2_b' depends on axioms: [propext]
+JSP773.EqB.blk_3_2_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 2 2 =
+    true
+'JSP773.EqB.blk_3_2_c' depends on axioms: [propext]
+JSP773.EqB.blk_3_2_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 2) =
+    true
+'JSP773.EqB.blk_3_2_d' depends on axioms: [propext]
+JSP773.EqB.blk_3_3_a :
+  JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 3 1 1 =
+    true
+'JSP773.EqB.blk_3_3_a' depends on axioms: [propext]
+JSP773.EqB.blk_3_3_b :
+  (List.range' 2 9).all
+      (JSP773.EqB.certBlkQ 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 3 1) =
+    true
+'JSP773.EqB.blk_3_3_b' depends on axioms: [propext]
+JSP773.EqB.blk_3_3_c :
+  JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+      (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 3 2 =
+    true
+'JSP773.EqB.blk_3_3_c' depends on axioms: [propext]
+JSP773.EqB.blk_3_3_d :
+  (List.range' 3 8).all
+      (JSP773.EqB.certBlkP 10 JSP773.EqB.tbl4 (JSP773.EqB.dPTab 4)
+        (JSP773.EqB.phiTab 4 10 (JSP773.EqB.maxAB JSP773.EqB.tbl4)) 3 3) =
+    true
+'JSP773.EqB.blk_3_3_d' depends on axioms: [propext]
+JSP773.TriC0.lowGroup0_eq : List.map (JSP773.TriC0.filterGrp 0 6400800) JSP773.TriC0.LtabLow = JSP773.TriC0.lowGroup0
+'JSP773.TriC0.lowGroup0_eq' depends on axioms: [propext]
+JSP773.TriC0.lowCheck1_0 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup0 false false 4 3 = true
+'JSP773.TriC0.lowCheck1_0' depends on axioms: [propext]
+JSP773.TriC0.lowCheck2_0 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup0 false false 4 4 = true
+'JSP773.TriC0.lowCheck2_0' depends on axioms: [propext]
+JSP773.TriC0.lowCheck5_0 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup0 false false 5 3 = true
+'JSP773.TriC0.lowCheck5_0' depends on axioms: [propext]
+JSP773.TriC0.lowCheck13_0 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup0 false true 4 3 = true
+'JSP773.TriC0.lowCheck13_0' depends on axioms: [propext]
+JSP773.TriC0.lowCheck16_0 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup0 false true 5 3 = true
+'JSP773.TriC0.lowCheck16_0' depends on axioms: [propext]
+JSP773.TriC0.lowCheck22_0 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup0 true false 5 3 = true
+'JSP773.TriC0.lowCheck22_0' depends on axioms: [propext]
+JSP773.TriC0.lowCheck31_0 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup0 true true 5 3 = true
+'JSP773.TriC0.lowCheck31_0' depends on axioms: [propext]
+JSP773.TriC0.lowGroup1_eq :
+  List.map (JSP773.TriC0.filterGrp 6400800 64000440) JSP773.TriC0.LtabLow = JSP773.TriC0.lowGroup1
+'JSP773.TriC0.lowGroup1_eq' depends on axioms: [propext]
+JSP773.TriC0.lowCheck1_1 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup1 false false 4 3 = true
+'JSP773.TriC0.lowCheck1_1' depends on axioms: [propext]
+JSP773.TriC0.lowCheck2_1 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup1 false false 4 4 = true
+'JSP773.TriC0.lowCheck2_1' depends on axioms: [propext]
+JSP773.TriC0.lowCheck5_1 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup1 false false 5 3 = true
+'JSP773.TriC0.lowCheck5_1' depends on axioms: [propext]
+JSP773.TriC0.lowCheck13_1 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup1 false true 4 3 = true
+'JSP773.TriC0.lowCheck13_1' depends on axioms: [propext]
+JSP773.TriC0.lowCheck16_1 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup1 false true 5 3 = true
+'JSP773.TriC0.lowCheck16_1' depends on axioms: [propext]
+JSP773.TriC0.lowCheck22_1 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup1 true false 5 3 = true
+'JSP773.TriC0.lowCheck22_1' depends on axioms: [propext]
+JSP773.TriC0.lowCheck31_1 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup1 true true 5 3 = true
+'JSP773.TriC0.lowCheck31_1' depends on axioms: [propext]
+JSP773.TriC0.lowGroup2_eq :
+  List.map (JSP773.TriC0.filterGrp 64000440 128000401) JSP773.TriC0.LtabLow = JSP773.TriC0.lowGroup2
+'JSP773.TriC0.lowGroup2_eq' depends on axioms: [propext]
+JSP773.TriC0.lowCheck1_2 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup2 false false 4 3 = true
+'JSP773.TriC0.lowCheck1_2' depends on axioms: [propext]
+JSP773.TriC0.lowCheck2_2 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup2 false false 4 4 = true
+'JSP773.TriC0.lowCheck2_2' depends on axioms: [propext]
+JSP773.TriC0.lowCheck5_2 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup2 false false 5 3 = true
+'JSP773.TriC0.lowCheck5_2' depends on axioms: [propext]
+JSP773.TriC0.lowCheck13_2 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup2 false true 4 3 = true
+'JSP773.TriC0.lowCheck13_2' depends on axioms: [propext]
+JSP773.TriC0.lowCheck16_2 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup2 false true 5 3 = true
+'JSP773.TriC0.lowCheck16_2' depends on axioms: [propext]
+JSP773.TriC0.lowCheck22_2 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup2 true false 5 3 = true
+'JSP773.TriC0.lowCheck22_2' depends on axioms: [propext]
+JSP773.TriC0.lowCheck31_2 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup2 true true 5 3 = true
+'JSP773.TriC0.lowCheck31_2' depends on axioms: [propext]
+JSP773.TriC0.lowGroup3_eq :
+  List.map (JSP773.TriC0.filterGrp 128000401 1283200404) JSP773.TriC0.LtabLow = JSP773.TriC0.lowGroup3
+'JSP773.TriC0.lowGroup3_eq' depends on axioms: [propext]
+JSP773.TriC0.lowCheck1_3 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup3 false false 4 3 = true
+'JSP773.TriC0.lowCheck1_3' depends on axioms: [propext]
+JSP773.TriC0.lowCheck2_3 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup3 false false 4 4 = true
+'JSP773.TriC0.lowCheck2_3' depends on axioms: [propext]
+JSP773.TriC0.lowCheck5_3 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup3 false false 5 3 = true
+'JSP773.TriC0.lowCheck5_3' depends on axioms: [propext]
+JSP773.TriC0.lowCheck13_3 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup3 false true 4 3 = true
+'JSP773.TriC0.lowCheck13_3' depends on axioms: [propext]
+JSP773.TriC0.lowCheck16_3 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup3 false true 5 3 = true
+'JSP773.TriC0.lowCheck16_3' depends on axioms: [propext]
+JSP773.TriC0.lowCheck22_3 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup3 true false 5 3 = true
+'JSP773.TriC0.lowCheck22_3' depends on axioms: [propext]
+JSP773.TriC0.lowCheck31_3 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup3 true true 5 3 = true
+'JSP773.TriC0.lowCheck31_3' depends on axioms: [propext]
+JSP773.TriC0.lowGroup4_eq :
+  List.map (JSP773.TriC0.filterGrp 1283200404 3840000001) JSP773.TriC0.LtabLow = JSP773.TriC0.lowGroup4
+'JSP773.TriC0.lowGroup4_eq' depends on axioms: [propext]
+JSP773.TriC0.lowCheck1_4 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup4 false false 4 3 = true
+'JSP773.TriC0.lowCheck1_4' depends on axioms: [propext]
+JSP773.TriC0.lowCheck2_4 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup4 false false 4 4 = true
+'JSP773.TriC0.lowCheck2_4' depends on axioms: [propext]
+JSP773.TriC0.lowCheck5_4 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup4 false false 5 3 = true
+'JSP773.TriC0.lowCheck5_4' depends on axioms: [propext]
+JSP773.TriC0.lowCheck13_4 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup4 false true 4 3 = true
+'JSP773.TriC0.lowCheck13_4' depends on axioms: [propext]
+JSP773.TriC0.lowCheck16_4 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup4 false true 5 3 = true
+'JSP773.TriC0.lowCheck16_4' depends on axioms: [propext]
+JSP773.TriC0.lowCheck22_4 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup4 true false 5 3 = true
+'JSP773.TriC0.lowCheck22_4' depends on axioms: [propext]
+JSP773.TriC0.lowCheck31_4 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup4 true true 5 3 = true
+'JSP773.TriC0.lowCheck31_4' depends on axioms: [propext]
+JSP773.TriC0.lowGroup5_eq :
+  List.map (JSP773.TriC0.filterGrp 3840000001 100000000000000) JSP773.TriC0.LtabLow = JSP773.TriC0.lowGroup5
+'JSP773.TriC0.lowGroup5_eq' depends on axioms: [propext]
+JSP773.TriC0.lowCheck1_5 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup5 false false 4 3 = true
+'JSP773.TriC0.lowCheck1_5' depends on axioms: [propext]
+JSP773.TriC0.lowCheck2_5 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup5 false false 4 4 = true
+'JSP773.TriC0.lowCheck2_5' depends on axioms: [propext]
+JSP773.TriC0.lowCheck5_5 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup5 false false 5 3 = true
+'JSP773.TriC0.lowCheck5_5' depends on axioms: [propext]
+JSP773.TriC0.lowCheck13_5 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup5 false true 4 3 = true
+'JSP773.TriC0.lowCheck13_5' depends on axioms: [propext]
+JSP773.TriC0.lowCheck16_5 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup5 false true 5 3 = true
+'JSP773.TriC0.lowCheck16_5' depends on axioms: [propext]
+JSP773.TriC0.lowCheck22_5 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup5 true false 5 3 = true
+'JSP773.TriC0.lowCheck22_5' depends on axioms: [propext]
+JSP773.TriC0.lowCheck31_5 : JSP773.TriC0.blockOKT JSP773.TriC0.certLow JSP773.TriC0.lowGroup5 true true 5 3 = true
+'JSP773.TriC0.lowCheck31_5' depends on axioms: [propext]
+blkOKHigh_0 :
+  (List.take 44 (JSP773.TriC1.blockList JSP773.TriC0.certHigh)).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_0' depends on axioms: [propext]
+blkOKHigh_1 :
+  (List.take 1 (List.drop 44 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_1' depends on axioms: [propext]
+blkOKHigh_2 :
+  (List.take 1 (List.drop 45 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_2' depends on axioms: [propext]
+blkOKHigh_3 :
+  (List.take 1 (List.drop 46 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_3' depends on axioms: [propext]
+blkOKHigh_4 :
+  (List.take 8 (List.drop 47 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_4' depends on axioms: [propext]
+blkOKHigh_5 :
+  (List.take 1 (List.drop 55 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_5' depends on axioms: [propext]
+blkOKHigh_37 :
+  (List.take 31 (List.drop 221 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_37' depends on axioms: [propext]
+blkOKHigh_38 :
+  (List.take 43 (List.drop 252 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_38' depends on axioms: [propext]
+blkOKHigh_39 :
+  (List.take 1 (List.drop 295 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_39' depends on axioms: [propext]
+blkOKHigh_40 :
+  (List.take 1 (List.drop 296 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_40' depends on axioms: [propext]
+blkOKHigh_41 :
+  (List.take 1 (List.drop 297 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_41' depends on axioms: [propext]
+blkOKHigh_42 :
+  (List.take 2 (List.drop 298 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_42' depends on axioms: [propext]
+blkOKHigh_43 :
+  (List.take 16 (List.drop 300 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_43' depends on axioms: [propext]
+blkOKHigh_44 :
+  (List.take 1 (List.drop 316 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_44' depends on axioms: [propext]
+blkOKHigh_45 :
+  (List.take 1 (List.drop 317 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_45' depends on axioms: [propext]
+blkOKHigh_46 :
+  (List.take 3 (List.drop 318 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_46' depends on axioms: [propext]
+blkOKHigh_47 :
+  (List.take 13 (List.drop 321 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_47' depends on axioms: [propext]
+blkOKHigh_48 :
+  (List.take 5 (List.drop 334 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_48' depends on axioms: [propext]
+blkOKHigh_49 :
+  (List.take 15 (List.drop 339 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_49' depends on axioms: [propext]
+blkOKHigh_50 :
+  (List.take 40 (List.drop 354 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_50' depends on axioms: [propext]
+blkOKHigh_51 :
+  (List.take 22 (List.drop 394 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_51' depends on axioms: [propext]
+blkOKHigh_52 :
+  (List.take 1 (List.drop 416 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_52' depends on axioms: [propext]
+blkOKHigh_53 :
+  (List.take 3 (List.drop 417 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_53' depends on axioms: [propext]
+blkOKHigh_54 :
+  (List.take 17 (List.drop 420 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_54' depends on axioms: [propext]
+blkOKHigh_55 :
+  (List.take 2 (List.drop 437 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_55' depends on axioms: [propext]
+blkOKHigh_56 :
+  (List.take 15 (List.drop 439 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_56' depends on axioms: [propext]
+blkOKHigh_57 :
+  (List.take 12 (List.drop 454 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_57' depends on axioms: [propext]
+blkOKHigh_58 :
+  (List.take 14 (List.drop 466 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_58' depends on axioms: [propext]
+blkOKHigh_6 :
+  (List.take 1 (List.drop 56 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_6' depends on axioms: [propext]
+blkOKHigh_7 :
+  (List.take 1 (List.drop 57 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_7' depends on axioms: [propext]
+blkOKHigh_8 :
+  (List.take 2 (List.drop 58 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_8' depends on axioms: [propext]
+blkOKHigh_9 :
+  (List.take 6 (List.drop 60 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_9' depends on axioms: [propext]
+blkOKHigh_10 :
+  (List.take 1 (List.drop 66 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_10' depends on axioms: [propext]
+blkOKHigh_11 :
+  (List.take 1 (List.drop 67 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_11' depends on axioms: [propext]
+blkOKHigh_12 :
+  (List.take 1 (List.drop 68 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_12' depends on axioms: [propext]
+blkOKHigh_13 :
+  (List.take 7 (List.drop 69 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_13' depends on axioms: [propext]
+blkOKHigh_14 :
+  (List.take 1 (List.drop 76 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_14' depends on axioms: [propext]
+blkOKHigh_15 :
+  (List.take 1 (List.drop 77 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_15' depends on axioms: [propext]
+blkOKHigh_16 :
+  (List.take 3 (List.drop 78 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_16' depends on axioms: [propext]
+blkOKHigh_17 :
+  (List.take 5 (List.drop 81 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_17' depends on axioms: [propext]
+blkOKHigh_18 :
+  (List.take 2 (List.drop 86 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_18' depends on axioms: [propext]
+blkOKHigh_19 :
+  (List.take 6 (List.drop 88 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_19' depends on axioms: [propext]
+blkOKHigh_20 :
+  (List.take 7 (List.drop 94 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_20' depends on axioms: [propext]
+blkOKHigh_21 :
+  (List.take 16 (List.drop 101 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_21' depends on axioms: [propext]
+blkOKHigh_22 :
+  (List.take 47 (List.drop 117 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_22' depends on axioms: [propext]
+blkOKHigh_23 :
+  (List.take 1 (List.drop 164 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_23' depends on axioms: [propext]
+blkOKHigh_24 :
+  (List.take 1 (List.drop 165 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_24' depends on axioms: [propext]
+blkOKHigh_25 :
+  (List.take 1 (List.drop 166 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_25' depends on axioms: [propext]
+blkOKHigh_26 :
+  (List.take 9 (List.drop 167 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_26' depends on axioms: [propext]
+blkOKHigh_27 :
+  (List.take 1 (List.drop 176 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_27' depends on axioms: [propext]
+blkOKHigh_28 :
+  (List.take 3 (List.drop 177 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_28' depends on axioms: [propext]
+blkOKHigh_29 :
+  (List.take 7 (List.drop 180 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_29' depends on axioms: [propext]
+blkOKHigh_30 :
+  (List.take 1 (List.drop 187 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_30' depends on axioms: [propext]
+blkOKHigh_31 :
+  (List.take 3 (List.drop 188 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_31' depends on axioms: [propext]
+blkOKHigh_32 :
+  (List.take 6 (List.drop 191 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_32' depends on axioms: [propext]
+blkOKHigh_33 :
+  (List.take 2 (List.drop 197 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_33' depends on axioms: [propext]
+blkOKHigh_34 :
+  (List.take 7 (List.drop 199 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_34' depends on axioms: [propext]
+blkOKHigh_35 :
+  (List.take 4 (List.drop 206 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_35' depends on axioms: [propext]
+blkOKHigh_36 :
+  (List.take 11 (List.drop 210 (JSP773.TriC1.blockList JSP773.TriC0.certHigh))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certHigh true JSP773.TriC0.LtabHigh2 10) =
+    true
+'blkOKHigh_36' depends on axioms: [propext]
+blkOKLow_0 :
+  (List.take 35 (JSP773.TriC1.blockList JSP773.TriC0.certLow)).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_0' depends on axioms: [propext]
+blkOKLow_1 :
+  (List.take 15 (List.drop 35 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_1' depends on axioms: [propext]
+clearLow_2 (hw : JSP773.TriC1.certWF JSP773.TriC0.certLow = true)
+  (ht :
+    JSP773.TriC0.LtabLow =
+      JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11 JSP773.TriC0.certLow.jets) :
+  JSP773.TriC4.ClearedList JSP773.TriC0.certLow
+    (List.take 1 (List.drop 50 (JSP773.TriC1.blockList JSP773.TriC0.certLow)))
+'clearLow_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+blkOKLow_17 :
+  (List.take 1 (List.drop 89 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_17' depends on axioms: [propext]
+blkOKLow_18 :
+  (List.take 1 (List.drop 90 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_18' depends on axioms: [propext]
+blkOKLow_19 :
+  (List.take 9 (List.drop 91 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_19' depends on axioms: [propext]
+blkOKLow_20 :
+  (List.take 1 (List.drop 100 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_20' depends on axioms: [propext]
+blkOKLow_21 :
+  (List.take 9 (List.drop 101 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_21' depends on axioms: [propext]
+blkOKLow_22 :
+  (List.take 9 (List.drop 110 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_22' depends on axioms: [propext]
+blkOKLow_23 :
+  (List.take 27 (List.drop 119 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_23' depends on axioms: [propext]
+blkOKLow_24 :
+  (List.take 35 (List.drop 146 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_24' depends on axioms: [propext]
+blkOKLow_25 :
+  (List.take 22 (List.drop 181 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_25' depends on axioms: [propext]
+clearLow_26 (hw : JSP773.TriC1.certWF JSP773.TriC0.certLow = true)
+  (ht :
+    JSP773.TriC0.LtabLow =
+      JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11 JSP773.TriC0.certLow.jets) :
+  JSP773.TriC4.ClearedList JSP773.TriC0.certLow
+    (List.take 1 (List.drop 203 (JSP773.TriC1.blockList JSP773.TriC0.certLow)))
+'clearLow_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+blkOKLow_27 :
+  (List.take 1 (List.drop 204 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_27' depends on axioms: [propext]
+blkOKLow_28 :
+  (List.take 1 (List.drop 205 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_28' depends on axioms: [propext]
+blkOKLow_29 :
+  (List.take 1 (List.drop 206 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_29' depends on axioms: [propext]
+blkOKLow_30 :
+  (List.take 1 (List.drop 207 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_30' depends on axioms: [propext]
+blkOKLow_31 :
+  (List.take 3 (List.drop 208 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_31' depends on axioms: [propext]
+blkOKLow_32 :
+  (List.take 6 (List.drop 211 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_32' depends on axioms: [propext]
+clearLow_33 (hw : JSP773.TriC1.certWF JSP773.TriC0.certLow = true)
+  (ht :
+    JSP773.TriC0.LtabLow =
+      JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11 JSP773.TriC0.certLow.jets) :
+  JSP773.TriC4.ClearedList JSP773.TriC0.certLow
+    (List.take 1 (List.drop 217 (JSP773.TriC1.blockList JSP773.TriC0.certLow)))
+'clearLow_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+blkOKLow_34 :
+  (List.take 1 (List.drop 218 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_34' depends on axioms: [propext]
+blkOKLow_35 :
+  (List.take 1 (List.drop 219 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_35' depends on axioms: [propext]
+blkOKLow_36 :
+  (List.take 2 (List.drop 220 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_36' depends on axioms: [propext]
+blkOKLow_37 :
+  (List.take 8 (List.drop 222 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_37' depends on axioms: [propext]
+blkOKLow_38 :
+  (List.take 1 (List.drop 230 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_38' depends on axioms: [propext]
+blkOKLow_39 :
+  (List.take 1 (List.drop 231 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_39' depends on axioms: [propext]
+blkOKLow_40 :
+  (List.take 1 (List.drop 232 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_40' depends on axioms: [propext]
+blkOKLow_41 :
+  (List.take 9 (List.drop 233 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_41' depends on axioms: [propext]
+blkOKLow_42 :
+  (List.take 1 (List.drop 242 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_42' depends on axioms: [propext]
+clearLow_3 (hw : JSP773.TriC1.certWF JSP773.TriC0.certLow = true)
+  (ht :
+    JSP773.TriC0.LtabLow =
+      JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11 JSP773.TriC0.certLow.jets) :
+  JSP773.TriC4.ClearedList JSP773.TriC0.certLow
+    (List.take 1 (List.drop 51 (JSP773.TriC1.blockList JSP773.TriC0.certLow)))
+'clearLow_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+blkOKLow_43 :
+  (List.take 4 (List.drop 243 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_43' depends on axioms: [propext]
+blkOKLow_44 :
+  (List.take 6 (List.drop 247 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_44' depends on axioms: [propext]
+blkOKLow_45 :
+  (List.take 2 (List.drop 253 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_45' depends on axioms: [propext]
+blkOKLow_46 :
+  (List.take 8 (List.drop 255 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_46' depends on axioms: [propext]
+blkOKLow_47 :
+  (List.take 10 (List.drop 263 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_47' depends on axioms: [propext]
+blkOKLow_48 :
+  (List.take 33 (List.drop 273 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_48' depends on axioms: [propext]
+blkOKLow_49 :
+  (List.take 35 (List.drop 306 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_49' depends on axioms: [propext]
+blkOKLow_50 :
+  (List.take 29 (List.drop 341 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_50' depends on axioms: [propext]
+clearLow_51 (hw : JSP773.TriC1.certWF JSP773.TriC0.certLow = true)
+  (ht :
+    JSP773.TriC0.LtabLow =
+      JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11 JSP773.TriC0.certLow.jets) :
+  JSP773.TriC4.ClearedList JSP773.TriC0.certLow
+    (List.take 1 (List.drop 370 (JSP773.TriC1.blockList JSP773.TriC0.certLow)))
+'clearLow_51' depends on axioms: [propext, Classical.choice, Quot.sound]
+blkOKLow_52 :
+  (List.take 1 (List.drop 371 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_52' depends on axioms: [propext]
+blkOKLow_53 :
+  (List.take 1 (List.drop 372 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_53' depends on axioms: [propext]
+blkOKLow_54 :
+  (List.take 1 (List.drop 373 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_54' depends on axioms: [propext]
+blkOKLow_55 :
+  (List.take 6 (List.drop 374 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_55' depends on axioms: [propext]
+blkOKLow_56 :
+  (List.take 15 (List.drop 380 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_56' depends on axioms: [propext]
+blkOKLow_57 :
+  (List.take 1 (List.drop 395 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_57' depends on axioms: [propext]
+blkOKLow_58 :
+  (List.take 1 (List.drop 396 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_58' depends on axioms: [propext]
+blkOKLow_59 :
+  (List.take 1 (List.drop 397 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_59' depends on axioms: [propext]
+blkOKLow_60 :
+  (List.take 9 (List.drop 398 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_60' depends on axioms: [propext]
+blkOKLow_61 :
+  (List.take 9 (List.drop 407 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_61' depends on axioms: [propext]
+blkOKLow_62 :
+  (List.take 1 (List.drop 416 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_62' depends on axioms: [propext]
+blkOKLow_63 :
+  (List.take 1 (List.drop 417 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_63' depends on axioms: [propext]
+blkOKLow_64 :
+  (List.take 12 (List.drop 418 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_64' depends on axioms: [propext]
+blkOKLow_65 :
+  (List.take 4 (List.drop 430 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_65' depends on axioms: [propext]
+blkOKLow_66 :
+  (List.take 12 (List.drop 434 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_66' depends on axioms: [propext]
+blkOKLow_67 :
+  (List.take 11 (List.drop 446 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_67' depends on axioms: [propext]
+blkOKLow_68 :
+  (List.take 35 (List.drop 457 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_68' depends on axioms: [propext]
+blkOKLow_4 :
+  (List.take 1 (List.drop 52 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_4' depends on axioms: [propext]
+blkOKLow_5 :
+  (List.take 1 (List.drop 53 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_5' depends on axioms: [propext]
+blkOKLow_69 :
+  (List.take 31 (List.drop 492 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_69' depends on axioms: [propext]
+clearLow_70 (hw : JSP773.TriC1.certWF JSP773.TriC0.certLow = true)
+  (ht :
+    JSP773.TriC0.LtabLow =
+      JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11 JSP773.TriC0.certLow.jets) :
+  JSP773.TriC4.ClearedList JSP773.TriC0.certLow
+    (List.take 1 (List.drop 523 (JSP773.TriC1.blockList JSP773.TriC0.certLow)))
+'clearLow_70' depends on axioms: [propext, Classical.choice, Quot.sound]
+blkOKLow_71 :
+  (List.take 1 (List.drop 524 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_71' depends on axioms: [propext]
+blkOKLow_72 :
+  (List.take 1 (List.drop 525 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_72' depends on axioms: [propext]
+blkOKLow_73 :
+  (List.take 1 (List.drop 526 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_73' depends on axioms: [propext]
+blkOKLow_74 :
+  (List.take 1 (List.drop 527 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_74' depends on axioms: [propext]
+blkOKLow_75 :
+  (List.take 5 (List.drop 528 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_75' depends on axioms: [propext]
+blkOKLow_76 :
+  (List.take 15 (List.drop 533 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_76' depends on axioms: [propext]
+blkOKLow_77 :
+  (List.take 1 (List.drop 548 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_77' depends on axioms: [propext]
+blkOKLow_78 :
+  (List.take 1 (List.drop 549 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_78' depends on axioms: [propext]
+blkOKLow_79 :
+  (List.take 1 (List.drop 550 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_79' depends on axioms: [propext]
+blkOKLow_80 :
+  (List.take 3 (List.drop 551 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_80' depends on axioms: [propext]
+blkOKLow_81 :
+  (List.take 15 (List.drop 554 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_81' depends on axioms: [propext]
+blkOKLow_82 :
+  (List.take 1 (List.drop 569 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_82' depends on axioms: [propext]
+blkOKLow_83 :
+  (List.take 3 (List.drop 570 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_83' depends on axioms: [propext]
+blkOKLow_84 :
+  (List.take 13 (List.drop 573 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_84' depends on axioms: [propext]
+blkOKLow_85 :
+  (List.take 2 (List.drop 586 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_85' depends on axioms: [propext]
+blkOKLow_86 :
+  (List.take 11 (List.drop 588 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_86' depends on axioms: [propext]
+blkOKLow_87 :
+  (List.take 13 (List.drop 599 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_87' depends on axioms: [propext]
+blkOKLow_6 :
+  (List.take 2 (List.drop 54 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_6' depends on axioms: [propext]
+blkOKLow_7 :
+  (List.take 8 (List.drop 56 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_7' depends on axioms: [propext]
+clearLow_8 (hw : JSP773.TriC1.certWF JSP773.TriC0.certLow = true)
+  (ht :
+    JSP773.TriC0.LtabLow =
+      JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11 JSP773.TriC0.certLow.jets) :
+  JSP773.TriC4.ClearedList JSP773.TriC0.certLow
+    (List.take 1 (List.drop 64 (JSP773.TriC1.blockList JSP773.TriC0.certLow)))
+'clearLow_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+blkOKLow_9 :
+  (List.take 1 (List.drop 65 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_9' depends on axioms: [propext]
+blkOKLow_10 :
+  (List.take 1 (List.drop 66 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_10' depends on axioms: [propext]
+blkOKLow_11 :
+  (List.take 1 (List.drop 67 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_11' depends on axioms: [propext]
+blkOKLow_12 :
+  (List.take 9 (List.drop 68 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_12' depends on axioms: [propext]
+blkOKLow_13 :
+  (List.take 1 (List.drop 77 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_13' depends on axioms: [propext]
+blkOKLow_14 :
+  (List.take 1 (List.drop 78 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_14' depends on axioms: [propext]
+blkOKLow_15 :
+  (List.take 1 (List.drop 79 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_15' depends on axioms: [propext]
+blkOKLow_16 :
+  (List.take 9 (List.drop 80 (JSP773.TriC1.blockList JSP773.TriC0.certLow))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certLow true JSP773.TriC0.LtabLow 11) =
+    true
+'blkOKLow_16' depends on axioms: [propext]
+blkOKMiddle_0 :
+  (List.take 37 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle)).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_0' depends on axioms: [propext]
+blkOKMiddle_1 :
+  (List.take 10 (List.drop 37 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_1' depends on axioms: [propext]
+blkOKMiddle_2 :
+  (List.take 1 (List.drop 47 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_2' depends on axioms: [propext]
+blkOKMiddle_16 :
+  (List.take 1 (List.drop 74 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_16' depends on axioms: [propext]
+blkOKMiddle_17 :
+  (List.take 2 (List.drop 75 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_17' depends on axioms: [propext]
+blkOKMiddle_18 :
+  (List.take 5 (List.drop 77 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_18' depends on axioms: [propext]
+blkOKMiddle_19 :
+  (List.take 1 (List.drop 82 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_19' depends on axioms: [propext]
+blkOKMiddle_20 :
+  (List.take 1 (List.drop 83 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_20' depends on axioms: [propext]
+blkOKMiddle_21 :
+  (List.take 1 (List.drop 84 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_21' depends on axioms: [propext]
+blkOKMiddle_22 :
+  (List.take 2 (List.drop 85 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_22' depends on axioms: [propext]
+blkOKMiddle_23 :
+  (List.take 5 (List.drop 87 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_23' depends on axioms: [propext]
+blkOKMiddle_24 :
+  (List.take 1 (List.drop 92 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_24' depends on axioms: [propext]
+blkOKMiddle_25 :
+  (List.take 1 (List.drop 93 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_25' depends on axioms: [propext]
+blkOKMiddle_26 :
+  (List.take 1 (List.drop 94 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_26' depends on axioms: [propext]
+blkOKMiddle_27 :
+  (List.take 6 (List.drop 95 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_27' depends on axioms: [propext]
+blkOKMiddle_28 :
+  (List.take 1 (List.drop 101 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_28' depends on axioms: [propext]
+blkOKMiddle_29 :
+  (List.take 1 (List.drop 102 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_29' depends on axioms: [propext]
+blkOKMiddle_30 :
+  (List.take 6 (List.drop 103 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_30' depends on axioms: [propext]
+blkOKMiddle_31 :
+  (List.take 1 (List.drop 109 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_31' depends on axioms: [propext]
+blkOKMiddle_32 :
+  (List.take 6 (List.drop 110 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_32' depends on axioms: [propext]
+blkOKMiddle_33 :
+  (List.take 6 (List.drop 116 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_33' depends on axioms: [propext]
+blkOKMiddle_34 :
+  (List.take 19 (List.drop 122 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_34' depends on axioms: [propext]
+blkOKMiddle_35 :
+  (List.take 37 (List.drop 141 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_35' depends on axioms: [propext]
+blkOKMiddle_36 :
+  (List.take 5 (List.drop 178 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_36' depends on axioms: [propext]
+blkOKMiddle_37 :
+  (List.take 1 (List.drop 183 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_37' depends on axioms: [propext]
+blkOKMiddle_38 :
+  (List.take 1 (List.drop 184 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_38' depends on axioms: [propext]
+blkOKMiddle_39 :
+  (List.take 1 (List.drop 185 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_39' depends on axioms: [propext]
+blkOKMiddle_40 :
+  (List.take 1 (List.drop 186 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_40' depends on axioms: [propext]
+blkOKMiddle_41 :
+  (List.take 1 (List.drop 187 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_41' depends on axioms: [propext]
+blkOKMiddle_42 :
+  (List.take 8 (List.drop 188 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_42' depends on axioms: [propext]
+blkOKMiddle_43 :
+  (List.take 1 (List.drop 196 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_43' depends on axioms: [propext]
+blkOKMiddle_44 :
+  (List.take 1 (List.drop 197 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_44' depends on axioms: [propext]
+blkOKMiddle_45 :
+  (List.take 1 (List.drop 198 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_45' depends on axioms: [propext]
+blkOKMiddle_46 :
+  (List.take 3 (List.drop 199 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_46' depends on axioms: [propext]
+blkOKMiddle_47 :
+  (List.take 6 (List.drop 202 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_47' depends on axioms: [propext]
+blkOKMiddle_3 :
+  (List.take 1 (List.drop 48 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_3' depends on axioms: [propext]
+blkOKMiddle_48 :
+  (List.take 1 (List.drop 208 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_48' depends on axioms: [propext]
+blkOKMiddle_49 :
+  (List.take 1 (List.drop 209 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_49' depends on axioms: [propext]
+blkOKMiddle_50 :
+  (List.take 1 (List.drop 210 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_50' depends on axioms: [propext]
+blkOKMiddle_51 :
+  (List.take 3 (List.drop 211 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_51' depends on axioms: [propext]
+blkOKMiddle_52 :
+  (List.take 5 (List.drop 214 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_52' depends on axioms: [propext]
+blkOKMiddle_53 :
+  (List.take 1 (List.drop 219 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_53' depends on axioms: [propext]
+blkOKMiddle_54 :
+  (List.take 3 (List.drop 220 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_54' depends on axioms: [propext]
+blkOKMiddle_55 :
+  (List.take 6 (List.drop 223 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_55' depends on axioms: [propext]
+blkOKMiddle_56 :
+  (List.take 1 (List.drop 229 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_56' depends on axioms: [propext]
+blkOKMiddle_57 :
+  (List.take 5 (List.drop 230 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_57' depends on axioms: [propext]
+blkOKMiddle_58 :
+  (List.take 5 (List.drop 235 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_58' depends on axioms: [propext]
+blkOKMiddle_59 :
+  (List.take 6 (List.drop 240 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_59' depends on axioms: [propext]
+blkOKMiddle_60 :
+  (List.take 7 (List.drop 246 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_60' depends on axioms: [propext]
+blkOKMiddle_61 :
+  (List.take 16 (List.drop 253 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_61' depends on axioms: [propext]
+blkOKMiddle_62 :
+  (List.take 37 (List.drop 269 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_62' depends on axioms: [propext]
+blkOKMiddle_63 :
+  (List.take 25 (List.drop 306 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_63' depends on axioms: [propext]
+blkOKMiddle_64 :
+  (List.take 1 (List.drop 331 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_64' depends on axioms: [propext]
+blkOKMiddle_65 :
+  (List.take 1 (List.drop 332 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_65' depends on axioms: [propext]
+blkOKMiddle_66 :
+  (List.take 1 (List.drop 333 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_66' depends on axioms: [propext]
+blkOKMiddle_67 :
+  (List.take 1 (List.drop 334 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_67' depends on axioms: [propext]
+blkOKMiddle_68 :
+  (List.take 1 (List.drop 335 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_68' depends on axioms: [propext]
+blkOKMiddle_69 :
+  (List.take 16 (List.drop 336 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_69' depends on axioms: [propext]
+blkOKMiddle_70 :
+  (List.take 2 (List.drop 352 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_70' depends on axioms: [propext]
+blkOKMiddle_71 :
+  (List.take 1 (List.drop 354 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_71' depends on axioms: [propext]
+blkOKMiddle_72 :
+  (List.take 1 (List.drop 355 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_72' depends on axioms: [propext]
+blkOKMiddle_73 :
+  (List.take 1 (List.drop 356 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_73' depends on axioms: [propext]
+blkOKMiddle_74 :
+  (List.take 2 (List.drop 357 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_74' depends on axioms: [propext]
+blkOKMiddle_4 :
+  (List.take 1 (List.drop 49 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_4' depends on axioms: [propext]
+blkOKMiddle_5 :
+  (List.take 1 (List.drop 50 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_5' depends on axioms: [propext]
+blkOKMiddle_6 :
+  (List.take 8 (List.drop 51 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_6' depends on axioms: [propext]
+blkOKMiddle_75 :
+  (List.take 14 (List.drop 359 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_75' depends on axioms: [propext]
+blkOKMiddle_76 :
+  (List.take 1 (List.drop 373 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_76' depends on axioms: [propext]
+blkOKMiddle_77 :
+  (List.take 1 (List.drop 374 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_77' depends on axioms: [propext]
+blkOKMiddle_78 :
+  (List.take 2 (List.drop 375 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_78' depends on axioms: [propext]
+blkOKMiddle_79 :
+  (List.take 11 (List.drop 377 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_79' depends on axioms: [propext]
+blkOKMiddle_80 :
+  (List.take 1 (List.drop 388 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_80' depends on axioms: [propext]
+blkOKMiddle_81 :
+  (List.take 2 (List.drop 389 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_81' depends on axioms: [propext]
+blkOKMiddle_82 :
+  (List.take 9 (List.drop 391 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_82' depends on axioms: [propext]
+blkOKMiddle_83 :
+  (List.take 12 (List.drop 400 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_83' depends on axioms: [propext]
+blkOKMiddle_84 :
+  (List.take 37 (List.drop 412 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_84' depends on axioms: [propext]
+blkOKMiddle_85 :
+  (List.take 19 (List.drop 449 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_85' depends on axioms: [propext]
+blkOKMiddle_86 :
+  (List.take 1 (List.drop 468 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_86' depends on axioms: [propext]
+blkOKMiddle_87 :
+  (List.take 1 (List.drop 469 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_87' depends on axioms: [propext]
+blkOKMiddle_88 :
+  (List.take 1 (List.drop 470 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_88' depends on axioms: [propext]
+blkOKMiddle_89 :
+  (List.take 3 (List.drop 471 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_89' depends on axioms: [propext]
+blkOKMiddle_90 :
+  (List.take 15 (List.drop 474 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_90' depends on axioms: [propext]
+blkOKMiddle_91 :
+  (List.take 2 (List.drop 489 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_91' depends on axioms: [propext]
+blkOKMiddle_92 :
+  (List.take 1 (List.drop 491 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_92' depends on axioms: [propext]
+blkOKMiddle_93 :
+  (List.take 3 (List.drop 492 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_93' depends on axioms: [propext]
+blkOKMiddle_94 :
+  (List.take 13 (List.drop 495 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_94' depends on axioms: [propext]
+blkOKMiddle_95 :
+  (List.take 2 (List.drop 508 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_95' depends on axioms: [propext]
+blkOKMiddle_96 :
+  (List.take 2 (List.drop 510 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_96' depends on axioms: [propext]
+blkOKMiddle_97 :
+  (List.take 10 (List.drop 512 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_97' depends on axioms: [propext]
+blkOKMiddle_98 :
+  (List.take 6 (List.drop 522 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_98' depends on axioms: [propext]
+blkOKMiddle_99 :
+  (List.take 16 (List.drop 528 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_99' depends on axioms: [propext]
+blkOKMiddle_7 :
+  (List.take 1 (List.drop 59 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_7' depends on axioms: [propext]
+blkOKMiddle_8 :
+  (List.take 1 (List.drop 60 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_8' depends on axioms: [propext]
+blkOKMiddle_9 :
+  (List.take 1 (List.drop 61 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_9' depends on axioms: [propext]
+blkOKMiddle_10 :
+  (List.take 1 (List.drop 62 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_10' depends on axioms: [propext]
+blkOKMiddle_11 :
+  (List.take 1 (List.drop 63 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_11' depends on axioms: [propext]
+blkOKMiddle_12 :
+  (List.take 7 (List.drop 64 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_12' depends on axioms: [propext]
+blkOKMiddle_13 :
+  (List.take 1 (List.drop 71 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_13' depends on axioms: [propext]
+blkOKMiddle_14 :
+  (List.take 1 (List.drop 72 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_14' depends on axioms: [propext]
+blkOKMiddle_15 :
+  (List.take 1 (List.drop 73 (JSP773.TriC1.blockList JSP773.TriC0.certMiddle))).all
+      (JSP773.TriC4.blockOKA JSP773.TriC0.certMiddle true JSP773.TriC0.LtabMiddle 11) =
+    true
+'blkOKMiddle_15' depends on axioms: [propext]
+tabOKHigh_0 :
+  List.take 56 JSP773.TriC0.LtabHigh2 =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 56 JSP773.TriC0.certHigh.jets)
+'tabOKHigh_0' depends on axioms: [propext]
+tabOKHigh_1 :
+  List.take 23 (List.drop 56 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 23 (List.drop 56 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_1' depends on axioms: [propext]
+tabOKHigh_2 :
+  List.take 17 (List.drop 79 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 17 (List.drop 79 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_2' depends on axioms: [propext]
+tabOKHigh_3 :
+  List.take 13 (List.drop 96 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 13 (List.drop 96 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_3' depends on axioms: [propext]
+tabOKHigh_4 :
+  List.take 9 (List.drop 109 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 9 (List.drop 109 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_4' depends on axioms: [propext]
+tabOKHigh_5 :
+  List.take 10 (List.drop 118 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 10 (List.drop 118 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_5' depends on axioms: [propext]
+tabOKHigh_6 :
+  List.take 9 (List.drop 128 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 9 (List.drop 128 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_6' depends on axioms: [propext]
+tabOKHigh_7 :
+  List.take 8 (List.drop 137 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 8 (List.drop 137 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_7' depends on axioms: [propext]
+tabOKHigh_8 :
+  List.take 6 (List.drop 145 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 6 (List.drop 145 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_8' depends on axioms: [propext]
+tabOKHigh_9 :
+  List.take 5 (List.drop 151 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 5 (List.drop 151 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_9' depends on axioms: [propext]
+tabOKHigh_10 :
+  List.take 7 (List.drop 156 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 7 (List.drop 156 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_10' depends on axioms: [propext]
+tabOKHigh_11 :
+  List.take 6 (List.drop 163 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 6 (List.drop 163 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_11' depends on axioms: [propext]
+tabOKHigh_12 :
+  List.take 5 (List.drop 169 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 5 (List.drop 169 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_12' depends on axioms: [propext]
+tabOKHigh_13 :
+  List.take 4 (List.drop 174 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 4 (List.drop 174 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_13' depends on axioms: [propext]
+tabOKHigh_14 :
+  List.take 3 (List.drop 178 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 3 (List.drop 178 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_14' depends on axioms: [propext]
+tabOKHigh_15 :
+  List.take 3 (List.drop 181 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 3 (List.drop 181 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_15' depends on axioms: [propext]
+tabOKHigh_16 :
+  List.take 5 (List.drop 184 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 5 (List.drop 184 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_16' depends on axioms: [propext]
+tabOKHigh_17 :
+  List.take 4 (List.drop 189 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 4 (List.drop 189 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_17' depends on axioms: [propext]
+tabOKHigh_18 :
+  List.take 3 (List.drop 193 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 3 (List.drop 193 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_18' depends on axioms: [propext]
+tabOKHigh_19 :
+  List.take 3 (List.drop 196 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 3 (List.drop 196 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_19' depends on axioms: [propext]
+tabOKHigh_20 :
+  List.take 4 (List.drop 199 JSP773.TriC0.LtabHigh2) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certHigh.shF JSP773.TriC0.certHigh.shG 10
+      (List.take 4 (List.drop 199 JSP773.TriC0.certHigh.jets))
+'tabOKHigh_20' depends on axioms: [propext]
+tabOKLow_0 :
+  List.take 53 JSP773.TriC0.LtabLow =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 53 JSP773.TriC0.certLow.jets)
+'tabOKLow_0' depends on axioms: [propext]
+tabOKLow_1 :
+  List.take 21 (List.drop 53 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 21 (List.drop 53 JSP773.TriC0.certLow.jets))
+'tabOKLow_1' depends on axioms: [propext]
+tabOKLow_2 :
+  List.take 14 (List.drop 74 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 14 (List.drop 74 JSP773.TriC0.certLow.jets))
+'tabOKLow_2' depends on axioms: [propext]
+tabOKLow_3 :
+  List.take 9 (List.drop 88 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 9 (List.drop 88 JSP773.TriC0.certLow.jets))
+'tabOKLow_3' depends on axioms: [propext]
+tabOKLow_4 :
+  List.take 13 (List.drop 97 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 13 (List.drop 97 JSP773.TriC0.certLow.jets))
+'tabOKLow_4' depends on axioms: [propext]
+tabOKLow_5 :
+  List.take 11 (List.drop 110 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 11 (List.drop 110 JSP773.TriC0.certLow.jets))
+'tabOKLow_5' depends on axioms: [propext]
+tabOKLow_6 :
+  List.take 8 (List.drop 121 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 8 (List.drop 121 JSP773.TriC0.certLow.jets))
+'tabOKLow_6' depends on axioms: [propext]
+tabOKLow_7 :
+  List.take 6 (List.drop 129 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 6 (List.drop 129 JSP773.TriC0.certLow.jets))
+'tabOKLow_7' depends on axioms: [propext]
+tabOKLow_8 :
+  List.take 6 (List.drop 135 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 6 (List.drop 135 JSP773.TriC0.certLow.jets))
+'tabOKLow_8' depends on axioms: [propext]
+tabOKLow_9 :
+  List.take 6 (List.drop 141 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 6 (List.drop 141 JSP773.TriC0.certLow.jets))
+'tabOKLow_9' depends on axioms: [propext]
+tabOKLow_54 :
+  List.take 2 (List.drop 282 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 282 JSP773.TriC0.certLow.jets))
+'tabOKLow_54' depends on axioms: [propext]
+tabOKLow_55 :
+  List.take 3 (List.drop 284 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 3 (List.drop 284 JSP773.TriC0.certLow.jets))
+'tabOKLow_55' depends on axioms: [propext]
+tabOKLow_56 :
+  List.take 2 (List.drop 287 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 287 JSP773.TriC0.certLow.jets))
+'tabOKLow_56' depends on axioms: [propext]
+tabOKLow_57 :
+  List.take 2 (List.drop 289 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 289 JSP773.TriC0.certLow.jets))
+'tabOKLow_57' depends on axioms: [propext]
+tabOKLow_58 :
+  List.take 2 (List.drop 291 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 291 JSP773.TriC0.certLow.jets))
+'tabOKLow_58' depends on axioms: [propext]
+tabOKLow_59 :
+  List.take 3 (List.drop 293 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 3 (List.drop 293 JSP773.TriC0.certLow.jets))
+'tabOKLow_59' depends on axioms: [propext]
+tabOKLow_60 :
+  List.take 2 (List.drop 296 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 296 JSP773.TriC0.certLow.jets))
+'tabOKLow_60' depends on axioms: [propext]
+tabOKLow_61 :
+  List.take 1 (List.drop 298 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 298 JSP773.TriC0.certLow.jets))
+'tabOKLow_61' depends on axioms: [propext]
+tabOKLow_62 :
+  List.take 1 (List.drop 299 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 299 JSP773.TriC0.certLow.jets))
+'tabOKLow_62' depends on axioms: [propext]
+tabOKLow_63 :
+  List.take 1 (List.drop 300 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 300 JSP773.TriC0.certLow.jets))
+'tabOKLow_63' depends on axioms: [propext]
+tabOKLow_64 :
+  List.take 1 (List.drop 301 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 301 JSP773.TriC0.certLow.jets))
+'tabOKLow_64' depends on axioms: [propext]
+tabOKLow_65 :
+  List.take 1 (List.drop 302 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 302 JSP773.TriC0.certLow.jets))
+'tabOKLow_65' depends on axioms: [propext]
+tabOKLow_66 :
+  List.take 1 (List.drop 303 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 303 JSP773.TriC0.certLow.jets))
+'tabOKLow_66' depends on axioms: [propext]
+tabOKLow_67 :
+  List.take 1 (List.drop 304 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 304 JSP773.TriC0.certLow.jets))
+'tabOKLow_67' depends on axioms: [propext]
+tabOKLow_68 :
+  List.take 1 (List.drop 305 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 305 JSP773.TriC0.certLow.jets))
+'tabOKLow_68' depends on axioms: [propext]
+tabOKLow_69 :
+  List.take 1 (List.drop 306 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 306 JSP773.TriC0.certLow.jets))
+'tabOKLow_69' depends on axioms: [propext]
+tabOKLow_70 :
+  List.take 1 (List.drop 307 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 307 JSP773.TriC0.certLow.jets))
+'tabOKLow_70' depends on axioms: [propext]
+tabOKLow_71 :
+  List.take 1 (List.drop 308 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 308 JSP773.TriC0.certLow.jets))
+'tabOKLow_71' depends on axioms: [propext]
+tabOKLow_72 :
+  List.take 1 (List.drop 309 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 309 JSP773.TriC0.certLow.jets))
+'tabOKLow_72' depends on axioms: [propext]
+tabOKLow_73 :
+  List.take 1 (List.drop 310 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 310 JSP773.TriC0.certLow.jets))
+'tabOKLow_73' depends on axioms: [propext]
+tabOKLow_74 :
+  List.take 1 (List.drop 311 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 311 JSP773.TriC0.certLow.jets))
+'tabOKLow_74' depends on axioms: [propext]
+tabOKLow_75 :
+  List.take 1 (List.drop 312 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 312 JSP773.TriC0.certLow.jets))
+'tabOKLow_75' depends on axioms: [propext]
+tabOKLow_76 :
+  List.take 1 (List.drop 313 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 313 JSP773.TriC0.certLow.jets))
+'tabOKLow_76' depends on axioms: [propext]
+tabOKLow_77 :
+  List.take 1 (List.drop 314 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 314 JSP773.TriC0.certLow.jets))
+'tabOKLow_77' depends on axioms: [propext]
+tabOKLow_78 :
+  List.take 1 (List.drop 315 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 315 JSP773.TriC0.certLow.jets))
+'tabOKLow_78' depends on axioms: [propext]
+tabOKLow_79 :
+  List.take 1 (List.drop 316 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 316 JSP773.TriC0.certLow.jets))
+'tabOKLow_79' depends on axioms: [propext]
+tabOKLow_80 :
+  List.take 1 (List.drop 317 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 317 JSP773.TriC0.certLow.jets))
+'tabOKLow_80' depends on axioms: [propext]
+tabOKLow_81 :
+  List.take 1 (List.drop 318 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 318 JSP773.TriC0.certLow.jets))
+'tabOKLow_81' depends on axioms: [propext]
+tabOKLow_82 :
+  List.take 1 (List.drop 319 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 319 JSP773.TriC0.certLow.jets))
+'tabOKLow_82' depends on axioms: [propext]
+tabOKLow_83 :
+  List.take 1 (List.drop 320 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 320 JSP773.TriC0.certLow.jets))
+'tabOKLow_83' depends on axioms: [propext]
+tabOKLow_84 :
+  List.take 1 (List.drop 321 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 321 JSP773.TriC0.certLow.jets))
+'tabOKLow_84' depends on axioms: [propext]
+tabOKLow_85 :
+  List.take 1 (List.drop 322 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 322 JSP773.TriC0.certLow.jets))
+'tabOKLow_85' depends on axioms: [propext]
+tabOKLow_86 :
+  List.take 1 (List.drop 323 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 323 JSP773.TriC0.certLow.jets))
+'tabOKLow_86' depends on axioms: [propext]
+tabOKLow_87 :
+  List.take 1 (List.drop 324 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 324 JSP773.TriC0.certLow.jets))
+'tabOKLow_87' depends on axioms: [propext]
+tabOKLow_88 :
+  List.take 1 (List.drop 325 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 325 JSP773.TriC0.certLow.jets))
+'tabOKLow_88' depends on axioms: [propext]
+tabOKLow_89 :
+  List.take 2 (List.drop 326 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 326 JSP773.TriC0.certLow.jets))
+'tabOKLow_89' depends on axioms: [propext]
+tabOKLow_90 :
+  List.take 2 (List.drop 328 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 328 JSP773.TriC0.certLow.jets))
+'tabOKLow_90' depends on axioms: [propext]
+tabOKLow_91 :
+  List.take 2 (List.drop 330 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 330 JSP773.TriC0.certLow.jets))
+'tabOKLow_91' depends on axioms: [propext]
+tabOKLow_92 :
+  List.take 1 (List.drop 332 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 332 JSP773.TriC0.certLow.jets))
+'tabOKLow_92' depends on axioms: [propext]
+tabOKLow_93 :
+  List.take 1 (List.drop 333 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 333 JSP773.TriC0.certLow.jets))
+'tabOKLow_93' depends on axioms: [propext]
+tabOKLow_94 :
+  List.take 1 (List.drop 334 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 334 JSP773.TriC0.certLow.jets))
+'tabOKLow_94' depends on axioms: [propext]
+tabOKLow_95 :
+  List.take 1 (List.drop 335 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 335 JSP773.TriC0.certLow.jets))
+'tabOKLow_95' depends on axioms: [propext]
+tabOKLow_96 :
+  List.take 1 (List.drop 336 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 336 JSP773.TriC0.certLow.jets))
+'tabOKLow_96' depends on axioms: [propext]
+tabOKLow_97 :
+  List.take 1 (List.drop 337 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 337 JSP773.TriC0.certLow.jets))
+'tabOKLow_97' depends on axioms: [propext]
+tabOKLow_98 :
+  List.take 1 (List.drop 338 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 338 JSP773.TriC0.certLow.jets))
+'tabOKLow_98' depends on axioms: [propext]
+tabOKLow_99 :
+  List.take 1 (List.drop 339 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 339 JSP773.TriC0.certLow.jets))
+'tabOKLow_99' depends on axioms: [propext]
+tabOKLow_100 :
+  List.take 1 (List.drop 340 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 340 JSP773.TriC0.certLow.jets))
+'tabOKLow_100' depends on axioms: [propext]
+tabOKLow_101 :
+  List.take 1 (List.drop 341 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 341 JSP773.TriC0.certLow.jets))
+'tabOKLow_101' depends on axioms: [propext]
+tabOKLow_102 :
+  List.take 1 (List.drop 342 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 342 JSP773.TriC0.certLow.jets))
+'tabOKLow_102' depends on axioms: [propext]
+tabOKLow_103 :
+  List.take 1 (List.drop 343 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 343 JSP773.TriC0.certLow.jets))
+'tabOKLow_103' depends on axioms: [propext]
+tabOKLow_104 :
+  List.take 1 (List.drop 344 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 344 JSP773.TriC0.certLow.jets))
+'tabOKLow_104' depends on axioms: [propext]
+tabOKLow_105 :
+  List.take 1 (List.drop 345 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 345 JSP773.TriC0.certLow.jets))
+'tabOKLow_105' depends on axioms: [propext]
+tabOKLow_106 :
+  List.take 1 (List.drop 346 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 346 JSP773.TriC0.certLow.jets))
+'tabOKLow_106' depends on axioms: [propext]
+tabOKLow_107 :
+  List.take 1 (List.drop 347 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 347 JSP773.TriC0.certLow.jets))
+'tabOKLow_107' depends on axioms: [propext]
+tabOKLow_108 :
+  List.take 1 (List.drop 348 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 348 JSP773.TriC0.certLow.jets))
+'tabOKLow_108' depends on axioms: [propext]
+tabOKLow_109 :
+  List.take 1 (List.drop 349 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 349 JSP773.TriC0.certLow.jets))
+'tabOKLow_109' depends on axioms: [propext]
+tabOKLow_110 :
+  List.take 1 (List.drop 350 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 350 JSP773.TriC0.certLow.jets))
+'tabOKLow_110' depends on axioms: [propext]
+tabOKLow_111 :
+  List.take 1 (List.drop 351 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 351 JSP773.TriC0.certLow.jets))
+'tabOKLow_111' depends on axioms: [propext]
+tabOKLow_112 :
+  List.take 1 (List.drop 352 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 352 JSP773.TriC0.certLow.jets))
+'tabOKLow_112' depends on axioms: [propext]
+tabOKLow_113 :
+  List.take 1 (List.drop 353 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 353 JSP773.TriC0.certLow.jets))
+'tabOKLow_113' depends on axioms: [propext]
+tabOKLow_114 :
+  List.take 1 (List.drop 354 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 354 JSP773.TriC0.certLow.jets))
+'tabOKLow_114' depends on axioms: [propext]
+tabOKLow_115 :
+  List.take 1 (List.drop 355 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 355 JSP773.TriC0.certLow.jets))
+'tabOKLow_115' depends on axioms: [propext]
+tabOKLow_116 :
+  List.take 1 (List.drop 356 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 356 JSP773.TriC0.certLow.jets))
+'tabOKLow_116' depends on axioms: [propext]
+tabOKLow_10 :
+  List.take 7 (List.drop 147 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 7 (List.drop 147 JSP773.TriC0.certLow.jets))
+'tabOKLow_10' depends on axioms: [propext]
+tabOKLow_11 :
+  List.take 6 (List.drop 154 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 6 (List.drop 154 JSP773.TriC0.certLow.jets))
+'tabOKLow_11' depends on axioms: [propext]
+tabOKLow_12 :
+  List.take 8 (List.drop 160 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 8 (List.drop 160 JSP773.TriC0.certLow.jets))
+'tabOKLow_12' depends on axioms: [propext]
+tabOKLow_13 :
+  List.take 6 (List.drop 168 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 6 (List.drop 168 JSP773.TriC0.certLow.jets))
+'tabOKLow_13' depends on axioms: [propext]
+tabOKLow_14 :
+  List.take 5 (List.drop 174 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 5 (List.drop 174 JSP773.TriC0.certLow.jets))
+'tabOKLow_14' depends on axioms: [propext]
+tabOKLow_117 :
+  List.take 1 (List.drop 357 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 357 JSP773.TriC0.certLow.jets))
+'tabOKLow_117' depends on axioms: [propext]
+tabOKLow_118 :
+  List.take 1 (List.drop 358 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 358 JSP773.TriC0.certLow.jets))
+'tabOKLow_118' depends on axioms: [propext]
+tabOKLow_119 :
+  List.take 1 (List.drop 359 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 359 JSP773.TriC0.certLow.jets))
+'tabOKLow_119' depends on axioms: [propext]
+tabOKLow_120 :
+  List.take 1 (List.drop 360 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 360 JSP773.TriC0.certLow.jets))
+'tabOKLow_120' depends on axioms: [propext]
+tabOKLow_121 :
+  List.take 1 (List.drop 361 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 361 JSP773.TriC0.certLow.jets))
+'tabOKLow_121' depends on axioms: [propext]
+tabOKLow_122 :
+  List.take 1 (List.drop 362 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 362 JSP773.TriC0.certLow.jets))
+'tabOKLow_122' depends on axioms: [propext]
+tabOKLow_123 :
+  List.take 1 (List.drop 363 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 363 JSP773.TriC0.certLow.jets))
+'tabOKLow_123' depends on axioms: [propext]
+tabOKLow_124 :
+  List.take 1 (List.drop 364 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 364 JSP773.TriC0.certLow.jets))
+'tabOKLow_124' depends on axioms: [propext]
+tabOKLow_125 :
+  List.take 1 (List.drop 365 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 365 JSP773.TriC0.certLow.jets))
+'tabOKLow_125' depends on axioms: [propext]
+tabOKLow_126 :
+  List.take 1 (List.drop 366 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 366 JSP773.TriC0.certLow.jets))
+'tabOKLow_126' depends on axioms: [propext]
+tabOKLow_127 :
+  List.take 1 (List.drop 367 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 367 JSP773.TriC0.certLow.jets))
+'tabOKLow_127' depends on axioms: [propext]
+tabOKLow_128 :
+  List.take 1 (List.drop 368 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 368 JSP773.TriC0.certLow.jets))
+'tabOKLow_128' depends on axioms: [propext]
+tabOKLow_129 :
+  List.take 1 (List.drop 369 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 369 JSP773.TriC0.certLow.jets))
+'tabOKLow_129' depends on axioms: [propext]
+tabOKLow_130 :
+  List.take 1 (List.drop 370 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 370 JSP773.TriC0.certLow.jets))
+'tabOKLow_130' depends on axioms: [propext]
+tabOKLow_131 :
+  List.take 1 (List.drop 371 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 371 JSP773.TriC0.certLow.jets))
+'tabOKLow_131' depends on axioms: [propext]
+tabOKLow_132 :
+  List.take 1 (List.drop 372 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 372 JSP773.TriC0.certLow.jets))
+'tabOKLow_132' depends on axioms: [propext]
+tabOKLow_133 :
+  List.take 1 (List.drop 373 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 373 JSP773.TriC0.certLow.jets))
+'tabOKLow_133' depends on axioms: [propext]
+tabOKLow_134 :
+  List.take 1 (List.drop 374 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 374 JSP773.TriC0.certLow.jets))
+'tabOKLow_134' depends on axioms: [propext]
+tabOKLow_135 :
+  List.take 1 (List.drop 375 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 375 JSP773.TriC0.certLow.jets))
+'tabOKLow_135' depends on axioms: [propext]
+tabOKLow_136 :
+  List.take 1 (List.drop 376 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 376 JSP773.TriC0.certLow.jets))
+'tabOKLow_136' depends on axioms: [propext]
+tabOKLow_137 :
+  List.take 1 (List.drop 377 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 377 JSP773.TriC0.certLow.jets))
+'tabOKLow_137' depends on axioms: [propext]
+tabOKLow_138 :
+  List.take 1 (List.drop 378 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 378 JSP773.TriC0.certLow.jets))
+'tabOKLow_138' depends on axioms: [propext]
+tabOKLow_139 :
+  List.take 1 (List.drop 379 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 379 JSP773.TriC0.certLow.jets))
+'tabOKLow_139' depends on axioms: [propext]
+tabOKLow_140 :
+  List.take 1 (List.drop 380 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 380 JSP773.TriC0.certLow.jets))
+'tabOKLow_140' depends on axioms: [propext]
+tabOKLow_141 :
+  List.take 1 (List.drop 381 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 381 JSP773.TriC0.certLow.jets))
+'tabOKLow_141' depends on axioms: [propext]
+tabOKLow_142 :
+  List.take 1 (List.drop 382 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 382 JSP773.TriC0.certLow.jets))
+'tabOKLow_142' depends on axioms: [propext]
+tabOKLow_143 :
+  List.take 1 (List.drop 383 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 383 JSP773.TriC0.certLow.jets))
+'tabOKLow_143' depends on axioms: [propext]
+tabOKLow_144 :
+  List.take 1 (List.drop 384 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 384 JSP773.TriC0.certLow.jets))
+'tabOKLow_144' depends on axioms: [propext]
+tabOKLow_145 :
+  List.take 1 (List.drop 385 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 385 JSP773.TriC0.certLow.jets))
+'tabOKLow_145' depends on axioms: [propext]
+tabOKLow_146 :
+  List.take 1 (List.drop 386 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 386 JSP773.TriC0.certLow.jets))
+'tabOKLow_146' depends on axioms: [propext]
+tabOKLow_147 :
+  List.take 1 (List.drop 387 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 387 JSP773.TriC0.certLow.jets))
+'tabOKLow_147' depends on axioms: [propext]
+tabOKLow_15 :
+  List.take 4 (List.drop 179 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 4 (List.drop 179 JSP773.TriC0.certLow.jets))
+'tabOKLow_15' depends on axioms: [propext]
+tabOKLow_16 :
+  List.take 4 (List.drop 183 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 4 (List.drop 183 JSP773.TriC0.certLow.jets))
+'tabOKLow_16' depends on axioms: [propext]
+tabOKLow_17 :
+  List.take 4 (List.drop 187 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 4 (List.drop 187 JSP773.TriC0.certLow.jets))
+'tabOKLow_17' depends on axioms: [propext]
+tabOKLow_18 :
+  List.take 3 (List.drop 191 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 3 (List.drop 191 JSP773.TriC0.certLow.jets))
+'tabOKLow_18' depends on axioms: [propext]
+tabOKLow_19 :
+  List.take 4 (List.drop 194 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 4 (List.drop 194 JSP773.TriC0.certLow.jets))
+'tabOKLow_19' depends on axioms: [propext]
+tabOKLow_20 :
+  List.take 3 (List.drop 198 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 3 (List.drop 198 JSP773.TriC0.certLow.jets))
+'tabOKLow_20' depends on axioms: [propext]
+tabOKLow_21 :
+  List.take 4 (List.drop 201 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 4 (List.drop 201 JSP773.TriC0.certLow.jets))
+'tabOKLow_21' depends on axioms: [propext]
+tabOKLow_22 :
+  List.take 2 (List.drop 205 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 205 JSP773.TriC0.certLow.jets))
+'tabOKLow_22' depends on axioms: [propext]
+tabOKLow_23 :
+  List.take 3 (List.drop 207 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 3 (List.drop 207 JSP773.TriC0.certLow.jets))
+'tabOKLow_23' depends on axioms: [propext]
+tabOKLow_24 :
+  List.take 3 (List.drop 210 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 3 (List.drop 210 JSP773.TriC0.certLow.jets))
+'tabOKLow_24' depends on axioms: [propext]
+tabOKLow_25 :
+  List.take 5 (List.drop 213 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 5 (List.drop 213 JSP773.TriC0.certLow.jets))
+'tabOKLow_25' depends on axioms: [propext]
+tabOKLow_26 :
+  List.take 4 (List.drop 218 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 4 (List.drop 218 JSP773.TriC0.certLow.jets))
+'tabOKLow_26' depends on axioms: [propext]
+tabOKLow_27 :
+  List.take 4 (List.drop 222 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 4 (List.drop 222 JSP773.TriC0.certLow.jets))
+'tabOKLow_27' depends on axioms: [propext]
+tabOKLow_28 :
+  List.take 4 (List.drop 226 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 4 (List.drop 226 JSP773.TriC0.certLow.jets))
+'tabOKLow_28' depends on axioms: [propext]
+tabOKLow_29 :
+  List.take 3 (List.drop 230 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 3 (List.drop 230 JSP773.TriC0.certLow.jets))
+'tabOKLow_29' depends on axioms: [propext]
+tabOKLow_30 :
+  List.take 4 (List.drop 233 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 4 (List.drop 233 JSP773.TriC0.certLow.jets))
+'tabOKLow_30' depends on axioms: [propext]
+tabOKLow_31 :
+  List.take 2 (List.drop 237 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 237 JSP773.TriC0.certLow.jets))
+'tabOKLow_31' depends on axioms: [propext]
+tabOKLow_32 :
+  List.take 3 (List.drop 239 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 3 (List.drop 239 JSP773.TriC0.certLow.jets))
+'tabOKLow_32' depends on axioms: [propext]
+tabOKLow_33 :
+  List.take 4 (List.drop 242 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 4 (List.drop 242 JSP773.TriC0.certLow.jets))
+'tabOKLow_33' depends on axioms: [propext]
+tabOKLow_34 :
+  List.take 2 (List.drop 246 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 246 JSP773.TriC0.certLow.jets))
+'tabOKLow_34' depends on axioms: [propext]
+tabOKLow_35 :
+  List.take 3 (List.drop 248 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 3 (List.drop 248 JSP773.TriC0.certLow.jets))
+'tabOKLow_35' depends on axioms: [propext]
+tabOKLow_36 :
+  List.take 3 (List.drop 251 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 3 (List.drop 251 JSP773.TriC0.certLow.jets))
+'tabOKLow_36' depends on axioms: [propext]
+tabOKLow_37 :
+  List.take 2 (List.drop 254 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 254 JSP773.TriC0.certLow.jets))
+'tabOKLow_37' depends on axioms: [propext]
+tabOKLow_38 :
+  List.take 1 (List.drop 256 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 256 JSP773.TriC0.certLow.jets))
+'tabOKLow_38' depends on axioms: [propext]
+tabOKLow_39 :
+  List.take 1 (List.drop 257 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 257 JSP773.TriC0.certLow.jets))
+'tabOKLow_39' depends on axioms: [propext]
+tabOKLow_40 :
+  List.take 1 (List.drop 258 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 258 JSP773.TriC0.certLow.jets))
+'tabOKLow_40' depends on axioms: [propext]
+tabOKLow_41 :
+  List.take 1 (List.drop 259 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 259 JSP773.TriC0.certLow.jets))
+'tabOKLow_41' depends on axioms: [propext]
+tabOKLow_42 :
+  List.take 1 (List.drop 260 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 260 JSP773.TriC0.certLow.jets))
+'tabOKLow_42' depends on axioms: [propext]
+tabOKLow_43 :
+  List.take 2 (List.drop 261 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 261 JSP773.TriC0.certLow.jets))
+'tabOKLow_43' depends on axioms: [propext]
+tabOKLow_44 :
+  List.take 1 (List.drop 263 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 263 JSP773.TriC0.certLow.jets))
+'tabOKLow_44' depends on axioms: [propext]
+tabOKLow_45 :
+  List.take 2 (List.drop 264 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 264 JSP773.TriC0.certLow.jets))
+'tabOKLow_45' depends on axioms: [propext]
+tabOKLow_46 :
+  List.take 1 (List.drop 266 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 266 JSP773.TriC0.certLow.jets))
+'tabOKLow_46' depends on axioms: [propext]
+tabOKLow_47 :
+  List.take 1 (List.drop 267 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 1 (List.drop 267 JSP773.TriC0.certLow.jets))
+'tabOKLow_47' depends on axioms: [propext]
+tabOKLow_48 :
+  List.take 2 (List.drop 268 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 268 JSP773.TriC0.certLow.jets))
+'tabOKLow_48' depends on axioms: [propext]
+tabOKLow_49 :
+  List.take 2 (List.drop 270 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 270 JSP773.TriC0.certLow.jets))
+'tabOKLow_49' depends on axioms: [propext]
+tabOKLow_50 :
+  List.take 2 (List.drop 272 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 272 JSP773.TriC0.certLow.jets))
+'tabOKLow_50' depends on axioms: [propext]
+tabOKLow_51 :
+  List.take 3 (List.drop 274 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 3 (List.drop 274 JSP773.TriC0.certLow.jets))
+'tabOKLow_51' depends on axioms: [propext]
+tabOKLow_52 :
+  List.take 3 (List.drop 277 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 3 (List.drop 277 JSP773.TriC0.certLow.jets))
+'tabOKLow_52' depends on axioms: [propext]
+tabOKLow_53 :
+  List.take 2 (List.drop 280 JSP773.TriC0.LtabLow) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certLow.shF JSP773.TriC0.certLow.shG 11
+      (List.take 2 (List.drop 280 JSP773.TriC0.certLow.jets))
+'tabOKLow_53' depends on axioms: [propext]
+tabOKMiddle_0 :
+  List.take 53 JSP773.TriC0.LtabMiddle =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 53 JSP773.TriC0.certMiddle.jets)
+'tabOKMiddle_0' depends on axioms: [propext]
+tabOKMiddle_1 :
+  List.take 23 (List.drop 53 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 23 (List.drop 53 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_1' depends on axioms: [propext]
+tabOKMiddle_2 :
+  List.take 12 (List.drop 76 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 12 (List.drop 76 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_2' depends on axioms: [propext]
+tabOKMiddle_3 :
+  List.take 14 (List.drop 88 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 14 (List.drop 88 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_3' depends on axioms: [propext]
+tabOKMiddle_4 :
+  List.take 11 (List.drop 102 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 11 (List.drop 102 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_4' depends on axioms: [propext]
+tabOKMiddle_5 :
+  List.take 8 (List.drop 113 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 8 (List.drop 113 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_5' depends on axioms: [propext]
+tabOKMiddle_6 :
+  List.take 7 (List.drop 121 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 7 (List.drop 121 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_6' depends on axioms: [propext]
+tabOKMiddle_7 :
+  List.take 7 (List.drop 128 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 7 (List.drop 128 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_7' depends on axioms: [propext]
+tabOKMiddle_8 :
+  List.take 8 (List.drop 135 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 8 (List.drop 135 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_8' depends on axioms: [propext]
+tabOKMiddle_9 :
+  List.take 7 (List.drop 143 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 7 (List.drop 143 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_9' depends on axioms: [propext]
+tabOKMiddle_10 :
+  List.take 5 (List.drop 150 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 5 (List.drop 150 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_10' depends on axioms: [propext]
+tabOKMiddle_11 :
+  List.take 5 (List.drop 155 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 5 (List.drop 155 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_11' depends on axioms: [propext]
+tabOKMiddle_12 :
+  List.take 5 (List.drop 160 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 5 (List.drop 160 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_12' depends on axioms: [propext]
+tabOKMiddle_13 :
+  List.take 3 (List.drop 165 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 3 (List.drop 165 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_13' depends on axioms: [propext]
+tabOKMiddle_14 :
+  List.take 4 (List.drop 168 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 4 (List.drop 168 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_14' depends on axioms: [propext]
+tabOKMiddle_15 :
+  List.take 6 (List.drop 172 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 6 (List.drop 172 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_15' depends on axioms: [propext]
+tabOKMiddle_16 :
+  List.take 5 (List.drop 178 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 5 (List.drop 178 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_16' depends on axioms: [propext]
+tabOKMiddle_17 :
+  List.take 5 (List.drop 183 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 5 (List.drop 183 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_17' depends on axioms: [propext]
+tabOKMiddle_18 :
+  List.take 4 (List.drop 188 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 4 (List.drop 188 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_18' depends on axioms: [propext]
+tabOKMiddle_19 :
+  List.take 4 (List.drop 192 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 4 (List.drop 192 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_19' depends on axioms: [propext]
+tabOKMiddle_20 :
+  List.take 2 (List.drop 196 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 2 (List.drop 196 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_20' depends on axioms: [propext]
+tabOKMiddle_21 :
+  List.take 3 (List.drop 198 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 3 (List.drop 198 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_21' depends on axioms: [propext]
+tabOKMiddle_22 :
+  List.take 2 (List.drop 201 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 2 (List.drop 201 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_22' depends on axioms: [propext]
+tabOKMiddle_23 :
+  List.take 2 (List.drop 203 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 2 (List.drop 203 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_23' depends on axioms: [propext]
+tabOKMiddle_24 :
+  List.take 2 (List.drop 205 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 2 (List.drop 205 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_24' depends on axioms: [propext]
+tabOKMiddle_25 :
+  List.take 3 (List.drop 207 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 3 (List.drop 207 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_25' depends on axioms: [propext]
+tabOKMiddle_26 :
+  List.take 4 (List.drop 210 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 4 (List.drop 210 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_26' depends on axioms: [propext]
+tabOKMiddle_27 :
+  List.take 3 (List.drop 214 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 3 (List.drop 214 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_27' depends on axioms: [propext]
+tabOKMiddle_28 :
+  List.take 2 (List.drop 217 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 2 (List.drop 217 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_28' depends on axioms: [propext]
+tabOKMiddle_29 :
+  List.take 2 (List.drop 219 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 2 (List.drop 219 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_29' depends on axioms: [propext]
+tabOKMiddle_30 :
+  List.take 2 (List.drop 221 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 2 (List.drop 221 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_30' depends on axioms: [propext]
+tabOKMiddle_31 :
+  List.take 2 (List.drop 223 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 2 (List.drop 223 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_31' depends on axioms: [propext]
+tabOKMiddle_32 :
+  List.take 2 (List.drop 225 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 2 (List.drop 225 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_32' depends on axioms: [propext]
+tabOKMiddle_33 :
+  List.take 2 (List.drop 227 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 2 (List.drop 227 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_33' depends on axioms: [propext]
+tabOKMiddle_34 :
+  List.take 2 (List.drop 229 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 2 (List.drop 229 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_34' depends on axioms: [propext]
+tabOKMiddle_35 :
+  List.take 2 (List.drop 231 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 2 (List.drop 231 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_35' depends on axioms: [propext]
+tabOKMiddle_36 :
+  List.take 2 (List.drop 233 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 2 (List.drop 233 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_36' depends on axioms: [propext]
+tabOKMiddle_37 :
+  List.take 2 (List.drop 235 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 2 (List.drop 235 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_37' depends on axioms: [propext]
+tabOKMiddle_38 :
+  List.take 1 (List.drop 237 JSP773.TriC0.LtabMiddle) =
+    JSP773.TriC0.expandAll true JSP773.TriC0.certMiddle.shF JSP773.TriC0.certMiddle.shG 11
+      (List.take 1 (List.drop 237 JSP773.TriC0.certMiddle.jets))
+'tabOKMiddle_38' depends on axioms: [propext]

@@ -24,10 +24,20 @@ def names():
     for i in range(1623): yield ns+f'exclude{i}'
     for x in 'unequal_after_rank unequal_v7 unequal_ranked erdos931_ranked shortClosed erdos931_finite linksClosed unequal_closed erdos931_unequal erdos931_of_equal'.split():
         yield ns+x
+    for name in (
+        'TriC1.blockFilter_sound', 'TriC4.finish_range', 'TriC4.clearRange_of_check',
+        'TriC4.marks_low', 'TriC4.marks_middle', 'TriC4.marks_high',
+        'TriC7.owed_marks', 'TriC7.owed_middle_ends',
+        'equalLengths_onePole_isEmpty', 'equalLengths_twoPole_isEmpty',
+        'triples_onePole_isEmpty', 'triples_twoPole_isEmpty',
+        'equalLengths_isEmpty', 'coreExclusion', 'erdos931_from_cases',
+        'erdos931_of_halves', 'erdos_931',
+    ):
+        yield 'JSP773.' + name
 expected=list(names())
 assert len(expected)==len(set(expected))
 if len(sys.argv)==1:
-    print('import JSP773.DLinksClosed')
+    print('import JSP773.Solution')
     for name in expected: print(f'#check {name}\n#print axioms {name}')
 else:
     log=Path(sys.argv[1]).read_text()

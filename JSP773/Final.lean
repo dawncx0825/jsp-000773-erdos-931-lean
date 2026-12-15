@@ -2,7 +2,7 @@ import JSP773.Core
 import JSP773.Glue.Main
 
 /-!
-# JSP-000773 / Erdős 931: what is left
+# JSP-000773 / Erdős 931: reduction to the two cases
 
 `glue : GlueStatement` is proved. Erdős 931 therefore follows from `CoreExclusion` alone, and
 `CoreExclusion` splits into the equal-length half (Appendices B, C) and the unequal-length half
@@ -18,7 +18,7 @@ theorem erdos931_of_coreExclusion (hc : CoreExclusion) : Erdos931Statement :=
   erdos931_of_core glue hc
 
 /-- Erdős 931 from the two halves of `CoreExclusion`. -/
-theorem erdos931_of_halves
+theorem erdos931_from_cases
     (hEq : ∀ k : ℕ, 3 ≤ k → IsEmpty (OnePoleData k k) ∧ IsEmpty (TwoPoleData k k))
     (hUn : ∀ k ℓ : ℕ, 3 ≤ ℓ → ℓ < k → IsEmpty (OnePoleData k ℓ) ∧ IsEmpty (TwoPoleData k ℓ)) :
     Erdos931Statement :=
